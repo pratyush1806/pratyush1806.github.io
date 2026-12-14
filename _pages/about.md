@@ -22,13 +22,13 @@ comments: false
           <i class="fas fa-map-marker-alt"></i> Australia
         </div>
         <div class="profile-social">
-          <a href="https://github.com/pratyush1806" target="_blank" rel="noopener">
-            <i class="fab fa-github"></i>
+          <a href="https://gitlab.com/pratyush.majumdar" target="_blank" rel="noopener">
+            <i class="fab fa-gitlab"></i>
           </a>
           <a href="https://pratyush1806.github.io/" target="_blank" rel="noopener">
             <i class="fas fa-globe"></i>
           </a>
-          <a href="https://www.linkedin.com/" target="_blank" rel="noopener"
+          <a href="https://www.linkedin.com/in/pratyush-majumdar-b754a88/" target="_blank" rel="noopener"
              aria-label="LinkedIn">
             <i class="fab fa-linkedin"></i>
           </a>
@@ -225,5 +225,143 @@ comments: false
     </div>
   </section>
 
-  
+  <!-- Selected Work -->
+  <section class="portfolio-section">
+    <div class="portfolio-section-heading">
+      <span>SELECTED WORK</span>
+      <h2>Projects & Achievements</h2>
+      <p>Some of the engineering challenges and initiatives I've worked on.</p>
+    </div>
+    <div class="project-list">
+      <div class="project-card">
+        <div class="project-number">01</div>
+        <div class="project-content">
+          <span class="project-category">CLOUD ARCHITECTURE & MIGRATION</span>
+          <h4>Large-Scale Cloud Transformation</h4>
+          <p>
+            Led infrastructure modernisation initiatives, migrating
+            on-premises workloads to cloud infrastructure while improving
+            scalability, availability, security and operational efficiency.
+          </p>
+          <div class="project-tags">
+            <span>AWS</span>
+            <span>Cloud Migration</span>
+            <span>High Availability</span>
+            <span>Security</span>
+          </div>
+        </div>
+      </div>
+      <div class="project-card">
+        <div class="project-number">02</div>
+        <div class="project-content">
+          <span class="project-category">APPLICATION SECURITY</span>
+          <h4>Cloudflare Security & Edge Protection</h4>
+          <p>
+            Worked on security architecture covering WAF implementation,
+            DDoS protection, bot management, rate limiting, Zero Trust
+            access and CDN security for internet-facing applications.
+          </p>
+          <div class="project-tags">
+            <span>Cloudflare</span>
+            <span>WAF</span>
+            <span>DDoS Protection</span>
+            <span>Zero Trust</span>
+          </div>
+        </div>
+      </div>
+      <div class="project-card">
+        <div class="project-number">03</div>
+        <div class="project-content">
+          <span class="project-category">PLATFORM ENGINEERING</span>
+          <h4>High-Traffic Digital Publishing Platform</h4>
+          <p>
+            Worked on engineering and scaling high-traffic digital
+            publishing platforms handling millions of monthly page views.
+            Focus areas included backend performance, Elasticsearch,
+            application monitoring, automation and cloud optimisation.
+          </p>
+          <div class="project-tags">
+            <span>Java</span>
+            <span>PHP</span>
+            <span>Elasticsearch</span>
+            <span>Cloud</span>
+          </div>
+        </div>
+      </div>
+      <div class="project-card">
+        <div class="project-number">04</div>
+        <div class="project-content">
+          <span class="project-category">AI & ENGINEERING AUTOMATION</span>
+          <h4>Agentic AI & Intelligent Content Workflows</h4>
+          <p>
+            Explored AI-driven workflows for multilingual web data
+            processing, editorial assistance and content automation,
+            reducing manual effort and improving publishing efficiency.
+          </p>
+          <div class="project-tags">
+            <span>Generative AI</span>
+            <span>LLMs</span>
+            <span>Automation</span>
+            <span>AI Workflows</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Technical Interests -->
+  <section class="portfolio-section">
+    <div class="portfolio-section-heading">
+      <span>BEYOND THE DAY JOB</span>
+      <h2>Technical Interests</h2>
+    </div>
+    <div class="interest-panel">
+      <p>
+        Technology never stands still, and neither does my curiosity.
+        Outside day-to-day engineering responsibilities, I enjoy
+        experimenting with new technologies and documenting practical
+        solutions through this blog.
+      </p>
+      <div class="interest-grid">
+        <div><i class="fas fa-cloud"></i> Cloud Native Technologies</div>
+        <div><i class="fas fa-code"></i> Backend Engineering</div>
+        <div><i class="fas fa-server"></i> Kubernetes & Containers</div>
+        <div><i class="fas fa-shield-alt"></i> Cybersecurity</div>
+        <div><i class="fas fa-robot"></i> Local LLMs & AI</div>
+        <div><i class="fas fa-chart-line"></i> Performance Tuning</div>
+      </div>
+      <a href="/" class="portfolio-text-link">
+        Read my technical articles <i class="fas fa-arrow-right"></i>
+      </a>
+    </div>
+  </section>
+
+  <!-- Explore Blog -->
+  <section class="portfolio-section portfolio-explore">
+    <div class="portfolio-section-heading">
+      <span>EXPLORE THE BLOG</span>
+      <h2>Knowledge Worth Sharing</h2>
+      <p>
+        Practical tutorials, technical deep dives and lessons learned
+        from real-world engineering challenges.
+      </p>
+    </div>
+    <div class="blog-category-links">
+      <a href="/categories#Tutorial">
+        <i class="fas fa-terminal"></i>
+        <strong>Tutorials</strong>
+        <span>Hands-on technical guides</span>
+      </a>
+      <a href="/categories#Tuning">
+        <i class="fas fa-sliders-h"></i>
+        <strong>Performance Tuning</strong>
+        <span>Optimisation and troubleshooting</span>
+      </a>
+      <a href="/categories#Security">
+        <i class="fas fa-lock"></i>
+        <strong>Security</strong>
+        <span>Security and infrastructure insights</span>
+      </a>
+    </div>
+  </section>
 </div>

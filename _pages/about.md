@@ -85,14 +85,14 @@ comments: false
       </div>
       <div class="col-md-3 col-6">
         <div class="stat-card">
-          <h3>Millions</h3>
-          <p>Daily Platform Views</p>
+          <h3>60 M</h3>
+          <p>Daily Page Views (as per GA)</p>
         </div>
       </div>
       <div class="col-md-3 col-6">
         <div class="stat-card">
-          <h3>99.9%</h3>
-          <p>Platform Availability Achievement</p>
+          <h3>99.99%</h3>
+          <p>Platform Availability Achievement (as per Pingdom)</p>
         </div>
       </div>
     </div>

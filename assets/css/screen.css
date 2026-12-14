@@ -1402,20 +1402,20 @@ iframe {
     transition: opacity 0.2s ease;
 }
 
-.social-icon.github {
-    color: #333333;
+.social-icon.github i {
+    color: #333333 !important;
 }
 
-.social-icon.linkedin {
-    color: #0A66C2;
+.social-icon.linkedin i {
+    color: #0A66C2 !important;
 }
 
-.social-icon.globe {
-    color: #0EA5E9;
+.social-icon.globe i {
+    color: #0EA5E9 !important;
 }
 
-.social-icon.gitlab {
-    color: #FC6D26;
+.social-icon.gitlab i {
+    color: #FC6D26 !important;
 }
 
 .social-icon:hover {

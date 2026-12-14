@@ -19,7 +19,7 @@ comments: false
         <h2 class="profile-name">Pratyush Majumdar</h2>
         <p class="profile-designation">Engineering Leader | Cloud & Solutions Architect</p>
         <div class="profile-location">
-          <i class="fas fa-map-marker-alt"></i> Australia
+          <i class="fas fa-map-marker-alt"></i> Gurgaon, India
         </div>
         <div class="profile-social">
           <a href="https://gitlab.com/pratyush.majumdar" class="social-icon gitlab" target="_blank" rel="noopener">

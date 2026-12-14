@@ -63,7 +63,167 @@ comments: false
     </div>
   </section>
 
-   <div class="col-md-8 pr-5">
-      <p>This website is built with Jekyll and Mediumish template for Jekyll. Mediumish template for Jekyll is compatible with Github pages.</p>
-   </div>
+  <!-- Experience Highlights -->
+  <section class="portfolio-section">
+    <div class="portfolio-section-heading">
+      <span>THE JOURNEY</span>
+      <h2>Experience at a Glance</h2>
+      <p>A combination of engineering depth, architecture and technology leadership.</p>
+    </div>
+    <div class="row portfolio-stats">
+      <div class="col-md-3 col-6">
+        <div class="stat-card">
+          <h3>18+</h3>
+          <p>Years of Experience</p>
+        </div>
+      </div>
+      <div class="col-md-3 col-6">
+        <div class="stat-card">
+          <h3>30+</h3>
+          <p>Engineers Led</p>
+        </div>
+      </div>
+      <div class="col-md-3 col-6">
+        <div class="stat-card">
+          <h3>Millions</h3>
+          <p>Daily Platform Views</p>
+        </div>
+      </div>
+      <div class="col-md-3 col-6">
+        <div class="stat-card">
+          <h3>99.9%</h3>
+          <p>Platform Availability Achievement</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Areas of Expertise -->
+  <section class="portfolio-section">
+    <div class="portfolio-section-heading">
+      <span>WHAT I DO</span>
+      <h2>Areas of Expertise</h2>
+      <p>Technology capabilities developed through years of building and operating digital platforms.</p>
+    </div>
+    <div class="row">
+      <div class="col-md-4">
+        <div class="expertise-card">
+          <div class="expertise-icon">
+            <i class="fas fa-sitemap"></i>
+          </div>
+          <h4>Architecture & Engineering</h4>
+          <p>
+            Designing distributed systems, microservices, highly available
+            applications and scalable backend architectures.
+          </p>
+          <div class="expertise-tags">
+            <span>Java</span>
+            <span>PHP</span>
+            <span>Spring Boot</span>
+            <span>Microservices</span>
+            <span>MySQL</span>
+            <span>Redis</span>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="expertise-card">
+          <div class="expertise-icon">
+            <i class="fas fa-cloud"></i>
+          </div>
+          <h4>Cloud & DevOps</h4>
+          <p>
+            Building cloud infrastructure, automating deployments,
+            container orchestration and improving operational efficiency.
+          </p>
+          <div class="expertise-tags">
+            <span>AWS</span>
+            <span>GCP</span>
+            <span>Docker</span>
+            <span>Kubernetes</span>
+            <span>Terraform</span>
+            <span>CI/CD</span>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="expertise-card">
+          <div class="expertise-icon">
+            <i class="fas fa-shield-alt"></i>
+          </div>
+          <h4>Security & Infrastructure</h4>
+          <p>
+            Implementing application security, edge protection,
+            network security and infrastructure resilience.
+          </p>
+          <div class="expertise-tags">
+            <span>Cloudflare</span>
+            <span>WAF</span>
+            <span>DDoS</span>
+            <span>Zero Trust</span>
+            <span>API Security</span>
+            <span>ISO 27001</span>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="expertise-card">
+          <div class="expertise-icon">
+            <i class="fas fa-tachometer-alt"></i>
+          </div>
+          <h4>Performance Engineering</h4>
+          <p>
+            Optimising application performance, database operations,
+            caching strategies and large-scale web platforms.
+          </p>
+          <div class="expertise-tags">
+            <span>Redis</span>
+            <span>Elasticsearch</span>
+            <span>MySQL</span>
+            <span>APM</span>
+            <span>Load Testing</span>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="expertise-card">
+          <div class="expertise-icon">
+            <i class="fas fa-users-cog"></i>
+          </div>
+          <h4>Engineering Leadership</h4>
+          <p>
+            Leading cross-functional engineering teams, defining
+            technical strategy, mentoring engineers and driving delivery.
+          </p>
+          <div class="expertise-tags">
+            <span>VP Engineering</span>
+            <span>Technical Strategy</span>
+            <span>Agile</span>
+            <span>Team Building</span>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="expertise-card">
+          <div class="expertise-icon">
+            <i class="fas fa-brain"></i>
+          </div>
+          <h4>AI & Automation</h4>
+          <p>
+            Exploring local LLMs, AI-powered workflows, intelligent
+            automation and practical applications of generative AI.
+          </p>
+          <div class="expertise-tags">
+            <span>LLMs</span>
+            <span>RAG</span>
+            <span>Ollama</span>
+            <span>Qdrant</span>
+            <span>AI Agents</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  
 </div>

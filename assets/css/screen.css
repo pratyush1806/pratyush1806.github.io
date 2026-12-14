@@ -1393,3 +1393,31 @@ iframe {
     }
 
 }
+
+/* Social Icons colour */
+.social-icon {
+    font-size: 22px;
+    margin-right: 12px;
+    text-decoration: none;
+    transition: opacity 0.2s ease;
+}
+
+.social-icon.github {
+    color: #333333;
+}
+
+.social-icon.linkedin {
+    color: #0A66C2;
+}
+
+.social-icon.globe {
+    color: #0EA5E9;
+}
+
+.social-icon.gitlab {
+    color: #FC6D26;
+}
+
+.social-icon:hover {
+    opacity: 0.7;
+}

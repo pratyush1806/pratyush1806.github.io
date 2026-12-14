@@ -22,15 +22,15 @@ comments: false
           <i class="fas fa-map-marker-alt"></i> Australia
         </div>
         <div class="profile-social">
-          <a href="https://gitlab.com/pratyush.majumdar" target="_blank" rel="noopener">
-            <i class="fab fa-gitlab"></i>
+          <a href="https://gitlab.com/pratyush.majumdar" class="social-icon gitlab" target="_blank" rel="noopener">
+            <i class="fa-brands fa-gitlab"></i>
           </a>
-          <a href="https://pratyush1806.github.io/" target="_blank" rel="noopener">
-            <i class="fas fa-globe"></i>
+          <a href="https://pratyush1806.github.io/" class="social-icon globe" target="_blank" rel="noopener">
+            <i class="fa-brands fa-globe"></i>
           </a>
-          <a href="https://www.linkedin.com/in/pratyush-majumdar-b754a88/" target="_blank" rel="noopener"
+          <a href="https://www.linkedin.com/in/pratyush-majumdar-b754a88/" class="social-icon linkedin" target="_blank" rel="noopener"
              aria-label="LinkedIn">
-            <i class="fab fa-linkedin"></i>
+            <i class="fa-brands fa-linkedin"></i>
           </a>
         </div>
       </div>

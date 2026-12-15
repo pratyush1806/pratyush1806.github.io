@@ -14,7 +14,8 @@ comments: false
         <div class="portfolio-profile">
           <img src="{{site.baseurl}}/assets/images/profile.webp"
                alt="Pratyush Majumdar"
-               class="profile-image">
+               class="profile-image"
+               fetchpriority="high">
         </div>
         <h2 class="profile-name">Pratyush Majumdar</h2>
         <p class="profile-designation">Engineering Leader | Cloud & Solutions Architect</p>

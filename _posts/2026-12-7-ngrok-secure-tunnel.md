@@ -44,6 +44,13 @@ ngrok http 8080 --url https://<your_endpoint>.ngrok-free.dev
 ```
 ![Ngrok App](/assets/images/ngrok-app.jpg)
 
+### 4. Access the public URL
+```
+https://<your_endpoint>.ngrok-free.dev/
+```
+
+![Ngrok URL](/assets/images/ngrok-url.png)
+
 ### Ngrok Web Interface and Request Inspection
 Ngrok provides a local web interface that allows developers to inspect HTTP requests passing through the tunnel.
 ```

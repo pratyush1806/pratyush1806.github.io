@@ -16,6 +16,7 @@ One of its important principles is **Shift Left Security**, which means moving s
 
 ### Technology Stack
 The following tools are used in this implementation.
+
 | #  | Tool / Technology  | Purpose                                     |
 | -- | ------------------ | ------------------------------------------- |
 | 1  | Node.js            | Application runtime                         |
@@ -34,6 +35,7 @@ The following tools are used in this implementation.
 | 14 | Argo CD            | GitOps-based deployment                     |
 | 15 | OWASP ZAP          | Dynamic application security testing (DAST) |
 | 16 | Jenkins Email      | Pipeline notifications                      |
+{: .custom-table .striped }
 
 ### 1. Prerequisites
 Before implementing the pipeline, ensure that the following components are available.

@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Jenkins DevSecOps Pipeline for Node.js using Gitleaks, Trivy, OWASP ZAP, Sonarqube, ArgoCD and Docker"
+title: "Jenkins DevSecOps Pipeline for Node.js"
 author: pratyush
 categories: [ Tutorial ]
 image: assets/images/devsecops.png

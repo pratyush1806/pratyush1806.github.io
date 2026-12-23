@@ -51,6 +51,7 @@ eksctl version
 
 ### 4. Create an IAM user and assign required policy
 Create a user called `eksctl-user`. There's no single AWS-managed policy that covers `eksctl`, below are the minimum two AWS-managed policies plus two custom ones.
+
 **AWS managed policies**
 1. `AmazonEC2FullAccess`: VPC, subnets, security groups, NAT gateway, launch templates, and EC2 nodes.
 2. `AWSCloudFormationFullAccess`: eksctl creates the cluster and node group as CloudFormation stacks.

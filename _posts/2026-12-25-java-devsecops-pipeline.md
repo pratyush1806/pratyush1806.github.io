@@ -3,7 +3,7 @@ layout: post
 title: "DevSecOps Pipeline for Java, using Kubernetes and ArgoCD"
 author: pratyush
 categories: [ Tutorial ]
-image: assets/images/devsecops.png
+image: assets/images/devsecops-java.png
 description: "Building a DevSecOps pipeline for a Java application using Jenkins"
 comments: true
 ---

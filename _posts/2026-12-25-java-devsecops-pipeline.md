@@ -30,7 +30,7 @@ The following tools are used in this implementation.
 | 9  | Snyk               | Dependency vulnerability assessment         |
 | 10 | Docker             | Application containerization                |
 | 11 | Docker Hub         | Container image registry                    |
-| 12 | Kubernetes Cluster | Running Argo CD and the Node.js application |
+| 12 | Kubernetes Cluster | Running Argo CD and the Java application    |
 | 13 | Argo CD            | GitOps-based deployment                     |
 | 14 | OWASP ZAP          | Dynamic application security testing (DAST) |
 | 15 | Jenkins Email      | Pipeline notifications                      |

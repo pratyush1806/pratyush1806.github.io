@@ -146,22 +146,22 @@ Instead of executing every test and security scan sequentially, **Jenkins runs f
 
 ![Parallel Stages](/assets/images/parallel-stages.png)
 
-2.1. ESLint - Code Quality
+**2.1. ESLint - Code Quality**\
 ESLint performs static code analysis to identify coding errors, problematic patterns and inconsistencies.
 
-2.2. Unit Tests - Application Testing
+**2.2. Unit Tests - Application Testing**\
 The project uses the native Node.js test runner to execute automated tests. The coverage-enabled test execution helps assess how much of the application code is exercised by the tests. The Stage uses the `npm run test:coverage` command.
 
-2.3. SonarQube – SAST
+**2.3. SonarQube – SAST**\
 Static Application Security Testing (SAST) analyses source code without executing the application. The Jenkins pipeline sends the analysis to SonarQube using the configured server connection.
 
-2.4. Trivy – Filesystem Scan
+**2.4. Trivy – Filesystem Scan**\
 Trivy is an open-source security scanner that can identify vulnerabilities, exposed secrets and misconfigurations. In this stage, Trivy scans the application filesystem before Docker image creation. It generates an output report `trivy-fs-report.html`.
 
-2.5. Gitleaks Secrets Scan
+**2.5. Gitleaks Secrets Scan**\
 Gitleaks CLI inspects the source code and **Git commit history** for hardcoded credentials (such as API keys, passwords, private keys, and cloud tokens). It generates an output report `gitleaks-report.html`.
 
-2.6. npm Audit – Dependency Security
+**2.6. npm Audit – Dependency Security**\
 Node.js applications frequently depend on third-party npm packages. A vulnerable dependency can introduce security risks even when the application code itself is secure. `npm audit` checks the dependency tree against known security advisories.
 
 **3. Stage 3: Quality Gates**

@@ -137,9 +137,11 @@ A [Jenkinsfile](/assets/html/templates/Jenkinsfile) is a plain text file that de
 ![Jenkins Stage](/assets/images/jenkins-stage.png)
 
 **1. Stage 1: NPM Install**
+
 Jenkins initializes the required environment, reads the application version from package.json, identifies the Git commit and installs the Node.js dependencies.
 
 **2. Stage 2: Tests and Security Audits**
+
 Instead of executing every test and security scan sequentially, **Jenkins runs five independent activities in parallel**. This reduces the overall pipeline execution time while providing multiple layers of security and quality validation.
 
 ![Parallel Stages](/assets/images/parallel-stages.png)
@@ -163,18 +165,23 @@ Gitleaks CLI inspects the source code and **Git commit history** for hardcoded c
 Node.js applications frequently depend on third-party npm packages. A vulnerable dependency can introduce security risks even when the application code itself is secure. `npm audit` checks the dependency tree against known security advisories.
 
 **3. Stage 3: Quality Gates**
+
 This stage checks the result of the SonarQube analysis. The pipeline waits for the SonarQube Quality Gate result, with a five-minute timeout. If the Quality Gate fails, Jenkins aborts the pipeline. In this stage Sonar hits the configured Jenkins Webhook to post the Quality Gate results as per pre configured rules.
 
 **4. Stage 4: Docker Build**
+
 Once the application passes the Quality Gate, Jenkins builds the Docker image. The `Dockerfile` defines how the Node.js application is packaged into a container.
 
 **5. Stage 5: Trivy Docker Image Scan**
+
 Trivy therefore performs a second security assessment against the built Docker image. The scan identifies known vulnerabilities in the container image, including vulnerable operating system packages and application dependencies. It generates an output report `trivy-image-report.html`.
 
 **6. Stage 6: Docker Push to Docker Hub**
+
 After the Docker image has been built and scanned, Jenkins pushes it to Docker Hub. The pipeline authenticates using credentials stored in Jenkins rather than embedding credentials in the Jenkinsfile.
 
 **7. Stage 7: Trigger Argo CD GitOps**
+
 This stage integrates the CI pipeline with GitOps-based continuous deployment. Instead of directly deploying the application from Jenkins, the pipeline updates the Kubernetes deployment manifest using `yq` command in a separate GitOps repository.
 
 The process works as follows:
@@ -185,9 +192,11 @@ The process works as follows:
 5. Argo CD synchronizes the Kubernetes cluster with the desired state defined in Git.
 
 **8. Stage 8: DAST – OWASP ZAP Scan**
+
 After triggering the GitOps update, the pipeline executes a Dynamic Application Security Testing (DAST) scan using OWASP ZAP. Unlike SAST, which analyses source code, DAST tests the running application from an external perspective. In this implementation, ZAP uses the application's OpenAPI specification to understand the available API endpoints and perform API security testing. It generates an output report `zap-report.html`.
 
 **9. Stage 9: Email Pipeline Status**
+
 The final stage provides visibility into the pipeline execution result. Jenkins can send notifications to the relevant stakeholders when the pipeline succeeds or fails.
 
 This blog demonstrates how to implement a practical DevSecOps CI/CD pipeline for a Node.js application using Jenkins and a collection of open-source security tools. DevSecOps is not about adding more security tools to a pipeline. It is about making security an automated, measurable and continuous part of software engineering.

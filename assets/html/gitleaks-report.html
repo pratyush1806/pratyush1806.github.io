@@ -1,0 +1,574 @@
+<!DOCTYPE html>
+<!-- saved from url=(0085)http://localhost:8080/job/nodejs-orders-app/job/main/60/artifact/gitleaks-report.html -->
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+  
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Gitleaks | Security Scan Report</title>
+
+  <style>
+    :root {
+      --primary: #172554;
+      --primary-light: #1e3a8a;
+      --background: #f4f6fb;
+      --surface: #ffffff;
+      --text: #1e293b;
+      --muted: #64748b;
+      --border: #e2e8f0;
+      --danger: #dc2626;
+      --danger-bg: #fef2f2;
+      --success: #059669;
+      --success-bg: #ecfdf5;
+      --code-bg: #f1f5f9;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      padding: 35px 20px;
+      font-family: -apple-system, BlinkMacSystemFont,
+        "Segoe UI", Roboto, sans-serif;
+      background: var(--background);
+      color: var(--text);
+    }
+
+    .container {
+      max-width: 1450px;
+      margin: auto;
+    }
+
+    /* Header */
+
+    .header {
+      background: linear-gradient(120deg, #172554, #1e40af);
+      color: white;
+      padding: 30px 35px;
+      border-radius: 12px 12px 0 0;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 20px;
+    }
+
+    .header h1 {
+      margin: 0;
+      font-size: 26px;
+      font-weight: 700;
+      letter-spacing: -0.5px;
+    }
+
+    .header p {
+      margin: 8px 0 0;
+      color: #cbd5e1;
+      font-size: 13px;
+    }
+
+    .brand {
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: 2px;
+      color: #bfdbfe;
+      white-space: nowrap;
+    }
+
+    /* Main content */
+
+    .content {
+      background: var(--surface);
+      padding: 30px 35px;
+      border-radius: 0 0 12px 12px;
+      box-shadow: 0 8px 25px rgba(15, 23, 42, 0.06);
+    }
+
+    /* Status banner */
+
+    .status {
+      padding: 18px 22px;
+      border-radius: 8px;
+      margin-bottom: 25px;
+      display: flex;
+      align-items: center;
+      gap: 15px;
+    }
+
+    .status.clean {
+      background: var(--success-bg);
+      border: 1px solid #a7f3d0;
+      color: #047857;
+    }
+
+    .status.alert {
+      background: var(--danger-bg);
+      border: 1px solid #fecaca;
+      color: #b91c1c;
+    }
+
+    .status-icon {
+      font-size: 24px;
+      font-weight: bold;
+    }
+
+    .status-title {
+      font-size: 16px;
+      font-weight: 700;
+    }
+
+    .status-description {
+      font-size: 13px;
+      margin-top: 4px;
+      opacity: 0.85;
+    }
+
+    /* Summary cards */
+
+    .summary-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 18px;
+      margin-bottom: 30px;
+    }
+
+    .summary-card {
+      padding: 22px;
+      border: 1px solid var(--border);
+      border-radius: 9px;
+      background: #fff;
+    }
+
+    .summary-label {
+      color: var(--muted);
+      font-size: 12px;
+      text-transform: uppercase;
+      letter-spacing: 0.8px;
+      font-weight: 600;
+    }
+
+    .summary-value {
+      font-size: 30px;
+      font-weight: 750;
+      margin-top: 10px;
+      color: var(--primary);
+    }
+
+    .summary-note {
+      font-size: 12px;
+      color: var(--muted);
+      margin-top: 5px;
+    }
+
+    .danger-text {
+      color: var(--danger);
+    }
+
+    .success-text {
+      color: var(--success);
+    }
+
+    /* Findings section */
+
+    .section-heading {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 15px;
+    }
+
+    .section-heading h2 {
+      margin: 0;
+      font-size: 18px;
+      color: var(--primary);
+    }
+
+    .count-badge {
+      background: var(--danger-bg);
+      color: var(--danger);
+      padding: 5px 11px;
+      border-radius: 20px;
+      font-size: 12px;
+      font-weight: 700;
+      white-space: nowrap;
+    }
+
+    /* Table */
+
+    .table-wrapper {
+      width: 100%;
+      overflow-x: auto;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 13px;
+      min-width: 1050px;
+    }
+
+    th {
+      background: #f8fafc;
+      color: #475569;
+      text-align: left;
+      padding: 15px 13px;
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 0.6px;
+      border-bottom: 1px solid var(--border);
+      white-space: nowrap;
+    }
+
+    td {
+      padding: 14px 13px;
+      border-bottom: 1px solid var(--border);
+      vertical-align: top;
+      line-height: 1.5;
+    }
+
+    tbody tr:last-child td {
+      border-bottom: none;
+    }
+
+    tbody tr:hover {
+      background: #f8fafc;
+    }
+
+    code {
+      font-family: "SFMono-Regular", Consolas, monospace;
+      font-size: 12px;
+      background: var(--code-bg);
+      color: #334155;
+      padding: 4px 6px;
+      border-radius: 4px;
+      overflow-wrap: anywhere;
+    }
+
+    .rule-id {
+      color: #4338ca;
+      font-weight: 600;
+    }
+
+    .line-number {
+      font-weight: 700;
+      color: #475569;
+    }
+
+    .secret {
+      background: #fff1f2;
+      color: #be123c;
+      border: 1px solid #fecdd3;
+      display: inline-block;
+      max-width: 260px;
+      word-break: break-all;
+    }
+
+    .commit {
+      color: #0369a1;
+    }
+
+    /* Empty state */
+
+    .empty-state {
+      text-align: center;
+      padding: 55px 20px;
+      border: 1px dashed #a7f3d0;
+      background: #f0fdf4;
+      border-radius: 8px;
+    }
+
+    .empty-icon {
+      font-size: 38px;
+      color: var(--success);
+      margin-bottom: 12px;
+    }
+
+    .empty-state h3 {
+      margin: 0;
+      color: #047857;
+      font-size: 19px;
+    }
+
+    .empty-state p {
+      color: #64748b;
+      font-size: 13px;
+      margin-top: 8px;
+    }
+
+    /* Footer */
+
+    .footer {
+      text-align: center;
+      padding: 25px 10px 5px;
+      font-size: 12px;
+      color: var(--muted);
+    }
+
+    .footer strong {
+      color: var(--primary);
+    }
+
+    /* Responsive */
+
+    @media (max-width: 650px) {
+      body {
+        padding: 15px 10px;
+      }
+
+      .header,
+      .content {
+        padding: 22px 18px;
+      }
+
+      .header h1 {
+        font-size: 21px;
+      }
+
+      .brand {
+        display: none;
+      }
+
+      .summary-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    /* Print */
+
+    @media print {
+      body {
+        background: white;
+        padding: 0;
+      }
+
+      .container {
+        max-width: 100%;
+      }
+
+      .header,
+      .content {
+        box-shadow: none;
+      }
+
+      .header {
+        print-color-adjust: exact;
+        -webkit-print-color-adjust: exact;
+      }
+
+      .status,
+      .secret,
+      th {
+        print-color-adjust: exact;
+        -webkit-print-color-adjust: exact;
+      }
+
+      .table-wrapper {
+        overflow: visible;
+      }
+
+      table {
+        min-width: 0;
+        font-size: 10px;
+      }
+
+      tr {
+        page-break-inside: avoid;
+      }
+    }
+  </style>
+</head>
+
+<body>
+<div class="container">
+
+  <!-- Header -->
+  <header class="header">
+    <div>
+      <h1>Security Scan Report</h1>
+      <p>Git Repository Secret Detection &amp; Analysis</p>
+    </div>
+    <div class="brand">GITLEAKS</div>
+  </header>
+
+  <main class="content">
+
+    <!-- Security Status -->
+    <div class="status alert">
+      <div class="status-icon">⚠</div>
+      <div>
+        <div class="status-title">Security Issues Detected</div>
+        <div class="status-description">
+          Potential secrets found in the repository.
+          Immediate investigation and remediation are recommended.
+        </div>
+      </div>
+    </div>
+
+    <!-- Summary -->
+    <div class="summary-grid">
+
+      <div class="summary-card">
+        <div class="summary-label">Total Findings</div>
+        <div class="summary-value danger-text">
+          4
+        </div>
+        <div class="summary-note">Detected secret exposures</div>
+      </div>
+
+      <div class="summary-card">
+        <div class="summary-label">Scan Result</div>
+        <div class="summary-value" style="font-size:23px;">
+            <span class="danger-text">FAILED</span>
+        </div>
+        <div class="summary-note">Repository security assessment</div>
+      </div>
+
+    </div>
+
+    <!-- Findings -->
+
+    <div class="section-heading">
+      <h2>Detected Secrets</h2>
+      <span class="count-badge">
+        4 Finding(s)
+      </span>
+    </div>
+
+    <div class="table-wrapper">
+      <table>
+        <thead>
+          <tr>
+            <th>Rule ID</th>
+            <th>Description</th>
+            <th>File Location</th>
+            <th>Line</th>
+            <th>Commit</th>
+            <th>Author</th>
+            <th>Detected Secret</th>
+          </tr>
+        </thead>
+
+        <tbody>
+          <tr>
+            <td>
+              <code class="rule-id">sonar-api-token</code>
+            </td>
+
+            <td>Uncovered a Sonar API token, potentially compromising software vulnerability scanning and code security.</td>
+
+            <td>
+              <code>sonar-project.properties</code>
+            </td>
+
+            <td>
+              <span class="line-number">4</span>
+            </td>
+
+            <td>
+              <code class="commit">
+                f29cb02
+              </code>
+            </td>
+
+            <td>Pratyush Majumdar</td>
+
+            <td>
+              <code class="secret">REDACTED</code>
+            </td>
+          </tr>
+          <tr>
+            <td>
+              <code class="rule-id">sonar-api-token</code>
+            </td>
+
+            <td>Uncovered a Sonar API token, potentially compromising software vulnerability scanning and code security.</td>
+
+            <td>
+              <code>package.json</code>
+            </td>
+
+            <td>
+              <span class="line-number">10</span>
+            </td>
+
+            <td>
+              <code class="commit">
+                d4af605
+              </code>
+            </td>
+
+            <td>Pratyush Majumdar</td>
+
+            <td>
+              <code class="secret">REDACTED</code>
+            </td>
+          </tr>
+          <tr>
+            <td>
+              <code class="rule-id">sonar-api-token</code>
+            </td>
+
+            <td>Uncovered a Sonar API token, potentially compromising software vulnerability scanning and code security.</td>
+
+            <td>
+              <code>package.json</code>
+            </td>
+
+            <td>
+              <span class="line-number">10</span>
+            </td>
+
+            <td>
+              <code class="commit">
+                589c887
+              </code>
+            </td>
+
+            <td>Pratyush Majumdar</td>
+
+            <td>
+              <code class="secret">REDACTED</code>
+            </td>
+          </tr>
+          <tr>
+            <td>
+              <code class="rule-id">sonar-api-token</code>
+            </td>
+
+            <td>Uncovered a Sonar API token, potentially compromising software vulnerability scanning and code security.</td>
+
+            <td>
+              <code>package.json</code>
+            </td>
+
+            <td>
+              <span class="line-number">10</span>
+            </td>
+
+            <td>
+              <code class="commit">
+                6736ae2
+              </code>
+            </td>
+
+            <td>Pratyush Majumdar</td>
+
+            <td>
+              <code class="secret">REDACTED</code>
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <footer class="footer">
+      Generated by <strong>Gitleaks</strong> |
+      Automated DevSecOps Security Scanning
+    </footer>
+
+  </main>
+</div>
+
+
+</body></html>

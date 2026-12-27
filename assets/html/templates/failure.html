@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+        <html>
+        <body style="margin:0;padding:20px;background:#f3f4f6;font-family:Arial,sans-serif;color:#1f2937;">
+          <table width="100%" cellpadding="0" cellspacing="0" border="0">
+            <tr>
+              <td align="center">
+                <table width="600" cellpadding="0" cellspacing="0" border="0"
+                       style="max-width:600px;background:#ffffff;border-radius:10px;overflow:hidden;">
+
+                  <tr>
+                    <td style="background:#991b1b;padding:28px;color:#ffffff;">
+                      <h2 style="margin:0;font-size:22px;">&#9888; CI/CD PIPELINE ALERT</h2>
+                      <h1 style="margin:12px 0 5px;font-size:28px;">Build Failed</h1>
+                      <p style="margin:0;color:#fee2e2;font-size:14px;">
+                        Your pipeline encountered an error.
+                      </p>
+                    </td>
+                  </tr>
+
+                  <tr>
+                    <td style="padding:28px;">
+                      <h3 style="margin-top:0;">Build Summary</h3>
+
+                      <table width="100%" cellpadding="10" cellspacing="0"
+                             style="background:#f9fafb;border-radius:6px;font-size:14px;">
+                        <tr>
+                          <td><b>Application</b></td>
+                          <td>{{APP_NAME}}</td>
+                        </tr>
+                        <tr>
+                          <td><b>Job</b></td>
+                          <td>{{JOB_NAME}}</td>
+                        </tr>
+                        <tr>
+                          <td><b>Build Number</b></td>
+                          <td>#{{BUILD_NUMBER}}</td>
+                        </tr>
+                        <tr>
+                          <td><b>Branch</b></td>
+                          <td>{{BRANCH_NAME}}</td>
+                        </tr>
+                        <tr>
+                          <td><b>Status</b></td>
+                          <td style="color:#dc2626;"><b>FAILURE</b></td>
+                        </tr>
+                      </table>
+
+                      <div style="margin-top:22px;padding:16px;background:#fef2f2;border-left:4px solid #dc2626;">
+                        <b>Action Required</b>
+                        <p style="margin:8px 0 0;font-size:14px;">
+                          Review the Jenkins console output to identify
+                          the failure and take corrective action.
+                        </p>
+                      </div>
+
+                      <p style="margin:28px 0;text-align:center;">
+                        <a href="{{BUILD_URL}}console"
+                           style="background:#dc2626;color:#ffffff;text-decoration:none;
+                                  padding:13px 25px;border-radius:6px;font-weight:bold;
+                                  display:inline-block;">
+                          VIEW BUILD CONSOLE
+                        </a>
+                      </p>
+
+                      <p style="font-size:12px;color:#6b7280;text-align:center;">
+                        Automated notification from Jenkins CI/CD
+                      </p>
+                    </td>
+                  </tr>
+                </table>
+              </td>
+            </tr>
+          </table>
+        </body>
+        </html>

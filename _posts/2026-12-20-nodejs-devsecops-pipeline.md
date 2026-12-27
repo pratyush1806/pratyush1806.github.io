@@ -178,11 +178,11 @@ After the Docker image has been built and scanned, Jenkins pushes it to Docker H
 This stage integrates the CI pipeline with GitOps-based continuous deployment. Instead of directly deploying the application from Jenkins, the pipeline updates the Kubernetes deployment manifest using `yq` command in a separate GitOps repository.
 
 The process works as follows:
-	1. Jenkins clones the GitOps repository.
-	2. It updates the Docker image reference in k8s/deployment.yaml.
-	3. The updated manifest is committed and pushed to GitHub.
-	4. Argo CD detects the repository change.
-	5. Argo CD synchronizes the Kubernetes cluster with the desired state defined in Git.
+1. Jenkins clones the GitOps repository.
+2. It updates the Docker image reference in k8s/deployment.yaml.
+3. The updated manifest is committed and pushed to GitHub.
+4. Argo CD detects the repository change.
+5. Argo CD synchronizes the Kubernetes cluster with the desired state defined in Git.
 
 8. Stage 8: DAST – OWASP ZAP Scan
 After triggering the GitOps update, the pipeline executes a Dynamic Application Security Testing (DAST) scan using OWASP ZAP. Unlike SAST, which analyses source code, DAST tests the running application from an external perspective. In this implementation, ZAP uses the application's OpenAPI specification to understand the available API endpoints and perform API security testing. It generates an output report `zap-report.html`.

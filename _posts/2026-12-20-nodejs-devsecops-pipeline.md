@@ -58,6 +58,7 @@ Before implementing the pipeline, ensure that the following components are avail
 
 ### 2. Jenkins Server
 1. Install Jenkins using Brew and follow the process.
+
 ```
 # install command
 brew install jenkins

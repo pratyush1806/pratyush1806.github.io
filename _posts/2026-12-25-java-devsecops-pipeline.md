@@ -14,7 +14,7 @@ Traditionally, security testing was often treated as a separate activity perform
 
 One of its important principles is **Shift Left Security**, which means moving security checks closer to the beginning of the development lifecycle.
 
-### Technology Stack
+## Technology Stack
 The following tools are used in this implementation.
 
 | #  | Tool / Technology  | Purpose                                     |
@@ -36,7 +36,7 @@ The following tools are used in this implementation.
 | 15 | Jenkins Email      | Pipeline notifications                      |
 {: .custom-table .striped }
 
-### 1. Prerequisites
+## Prerequisites
 Before implementing the pipeline, ensure that the following components are available.
 1. Infrastructure
 2. Jenkins Server
@@ -46,18 +46,69 @@ Before implementing the pipeline, ensure that the following components are avail
 6. GitOps Repository for ArgoCD
 7. Jenkins Email setup
 
-### 2. DevSecOps Pipeline Architecture
+### 1. Infrastructure
+
+### 2. Jenkins Server
+
+### 3. SonarQube Server
+
+### 4. Docker Hub
+Create a Docker Hub repository to store the application images.
+![Dockerhub](/assets/images/dockerhub.png)
+
+### 5. Github Repository for the Java application
+```
+https://github.com/pratyush1806/java-orders-app
+```
+
+### 6. GitOps Repository for ArgoCD
+```
+https://github.com/pratyush1806/java-orders-gitops
+```
+
+### 7. Jenkins Email setup
+Template for Failure Emails. [Template](/assets/html/templates/failure.html)
+![Fixed](/assets/images/failure.png)
+
+Template for Fixed Emails. [Template](/assets/html/templates/fixed.html)
+![Failure](/assets/images/fixed.png)
+
+## DevSecOps Pipeline Architecture
 1. Stage 1: Gitleaks Secrets Scan
 2. Stage 2: Build & Unit Tests
-3. SAST Sonar Scan    
-4. Quality Gates
-5. Trivy Files Scan
-6. Snyk Dependency Scan
-7. Docker Build
-8. Trivy Docker Image Scan
-9. Docker Push to Docker Hub
-10. Trigger Argo CD GitOps
-11. DAST – OWASP ZAP Scan
-12. Email Pipeline Status
+3. Stage 3: SAST Sonar Scan    
+4. Stage 4: Quality Gates
+5. Stage 5: Trivy Files Scan
+6. Stage 6: Snyk Dependency Scan
+7. Stage 7: Docker Build
+8. Stage 8: Trivy Docker Image Scan
+9. Stage 9: Docker Push to Docker Hub
+10. Stage 10: Trigger Argo CD GitOps
+11. Stage 11: DAST – OWASP ZAP Scan
+12. Stage 12: Email Pipeline Status
+
+**1. Stage 1: Gitleaks Secrets Scan**\
+
+**2. Stage 2: Build & Unit Tests**\
+
+**3. Stage 3: SAST Sonar Scan**\
+
+**4. Stage 4: Quality Gates**\
+
+**5. Stage 5: Trivy Files Scan**\
+
+**6. Stage 6: Snyk Dependency Scan**\
+
+**7. Stage 7: Docker Build**\
+
+**8. Stage 8: Trivy Docker Image Scan**\
+
+**9. Stage 9: Docker Push to Docker Hub**\
+
+**10. Stage 10: Trigger Argo CD GitOps**\
+
+**11. Stage 11: DAST – OWASP ZAP Scan**\
+
+**12. Stage 12: Email Pipeline Status**
 
 This blog demonstrates how to implement a practical DevSecOps CI/CD pipeline for a Java application using Jenkins and a collection of open-source security tools. DevSecOps is not about adding more security tools to a pipeline. It is about making security an automated, measurable and continuous part of software engineering.

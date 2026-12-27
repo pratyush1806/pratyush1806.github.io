@@ -92,8 +92,6 @@ Deploy a SonarQube instance and configure it to accept analysis.
     3. Give the `jenkins` user all access (Browse, See Source Code, Administer Issues, Administer Security Hotspots,  Administer, Execute Analysis) to the project created above.
 3. Create a Webhook (Go to `Project Settings > Webhooks > Create`) for Quality Gates using the Jenkins Public URL. `https://<jenkins-public-url>/sonarqube-webhook/`.
 
-![Sonarqube](/assets/images/sonarqube.png)
-
 ### 4. Docker Hub
 Create a Docker Hub repository to store the application images.
 ![Dockerhub](/assets/images/dockerhub.png)
@@ -152,6 +150,8 @@ The project uses the native Node.js test runner to execute automated tests. The 
 
 **2.3. SonarQube – SAST**\
 Static Application Security Testing (SAST) analyses source code without executing the application. The Jenkins pipeline sends the analysis to SonarQube using the configured server connection.
+
+![Sonarqube](/assets/images/sonarqube.png)
 
 **2.4. Trivy – Filesystem Scan**\
 Trivy is an open-source security scanner that can identify vulnerabilities, exposed secrets and misconfigurations. In this stage, Trivy scans the application filesystem before Docker image creation. It generates an output report `trivy-fs-report.html`.

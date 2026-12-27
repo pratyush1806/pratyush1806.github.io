@@ -92,6 +92,8 @@ Deploy a SonarQube instance and configure it to accept analysis.
     3. Give the `jenkins` user all access (Browse, See Source Code, Administer Issues, Administer Security Hotspots,  Administer, Execute Analysis) to the project created above.
 3. Create a Webhook (Go to `Project Settings > Webhooks > Create`) for Quality Gates using the Jenkins Public URL. `https://<jenkins-public-url>/sonarqube-webhook/`.
 
+![Sonar Login](/assets/images/sonar-login.png)
+
 ### 4. Docker Hub
 Create a Docker Hub repository to store the application images.
 ![Dockerhub](/assets/images/dockerhub.png)
@@ -156,8 +158,12 @@ Static Application Security Testing (SAST) analyses source code without executin
 **2.4. Trivy – Filesystem Scan**\
 Trivy is an open-source security scanner that can identify vulnerabilities, exposed secrets and misconfigurations. In this stage, Trivy scans the application filesystem before Docker image creation. It generates an output report `trivy-fs-report.html`.
 
+![Trivy FS Report](/assets/images/trivy-fs-report.png)
+
 **2.5. Gitleaks Secrets Scan**\
 Gitleaks CLI inspects the source code and **Git commit history** for hardcoded credentials (such as API keys, passwords, private keys, and cloud tokens). It generates an output report `gitleaks-report.html`.
+
+![Gitleaks](/assets/images/gitleaks-report.png)
 
 **2.6. npm Audit – Dependency Security**\
 Node.js applications frequently depend on third-party npm packages. A vulnerable dependency can introduce security risks even when the application code itself is secure. `npm audit` checks the dependency tree against known security advisories.
@@ -170,6 +176,8 @@ Once the application passes the Quality Gate, Jenkins builds the Docker image. T
 
 **5. Stage 5: Trivy Docker Image Scan**\
 Trivy therefore performs a second security assessment against the built Docker image. The scan identifies known vulnerabilities in the container image, including vulnerable operating system packages and application dependencies. It generates an output report `trivy-image-report.html`.
+
+![Trivy Image Report](/assets/images/trivy-image-report.png)
 
 **6. Stage 6: Docker Push to Docker Hub**\
 After the Docker image has been built and scanned, Jenkins pushes it to Docker Hub. The pipeline authenticates using credentials stored in Jenkins rather than embedding credentials in the Jenkinsfile.
@@ -186,6 +194,8 @@ The process works as follows:
 
 **8. Stage 8: DAST – OWASP ZAP Scan**\
 After triggering the GitOps update, the pipeline executes a Dynamic Application Security Testing (DAST) scan using OWASP ZAP. Unlike SAST, which analyses source code, DAST tests the running application from an external perspective. In this implementation, ZAP uses the application's OpenAPI specification to understand the available API endpoints and perform API security testing. It generates an output report `zap-report.html`.
+
+![ZAP Report](/assets/images/zap-report.png)
 
 **9. Stage 9: Email Pipeline Status**\
 The final stage provides visibility into the pipeline execution result. Jenkins can send notifications to the relevant stakeholders when the pipeline succeeds or fails.

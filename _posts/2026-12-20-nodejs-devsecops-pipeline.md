@@ -139,7 +139,9 @@ A [Jenkinsfile](/assets/html/templates/Jenkinsfile) is a plain text file that de
 Jenkins initializes the required environment, reads the application version from package.json, identifies the Git commit and installs the Node.js dependencies.
 
 2. Stage 2: Tests and Security Audits
-Instead of executing every test and security scan sequentially, Jenkins runs five independent activities in parallel. This reduces the overall pipeline execution time while providing multiple layers of security and quality validation.
+Instead of executing every test and security scan sequentially, **Jenkins runs five independent activities in parallel**. This reduces the overall pipeline execution time while providing multiple layers of security and quality validation.
+
+![Parallel Stages](/assets/images/parallel-stages.png)
 
 2.1. ESLint - Code Quality
 ESLint performs static code analysis to identify coding errors, problematic patterns and inconsistencies.

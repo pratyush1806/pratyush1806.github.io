@@ -8,73 +8,51 @@ extra_css:
   - /assets/css/timeline.css
 ---
 
-<!-- Achievement 1 - With Image -->
-<article class="timeline-item left">
-  <div class="timeline-card">
-    <div class="timeline-image">
-      <img src="/assets/images/pexels-karola-g-6345367.jpg" alt="Cloud architecture project">
-      <span class="timeline-year">2027</span>
-    </div>
-    <div class="timeline-content">
-      <span class="timeline-category">CLOUD ARCHITECTURE</span>
-      <h2>Building Scalable Cloud Platforms</h2>
-      <p>
-        Designed and implemented scalable cloud infrastructure,
-        improving application availability, performance and
-        operational efficiency.
-      </p>
-      <div class="timeline-tags">
-        <span>AWS</span>
-        <span>Kubernetes</span>
-        <span>DevOps</span>
+<ol class="timeline">
+
+  <!-- Card with image -->
+  <li class="timeline-item">
+    <article class="timeline-card">
+      <img src="/assets/images/pexels-karola-g-6345367.jpg" alt="Illustration of mountains">
+      <div class="timeline-body">
+        <time datetime="2023-03">March 2023</time>
+        <h3>Company founded</h3>
+        <p>Three of us started work from a shared studio with one idea and a borrowed desk.</p>
       </div>
-    </div>
-  </div>
-</article>
+    </article>
+  </li>
 
-
-<!-- Achievement 2 - Without Image -->
-<article class="timeline-item right">
-  <div class="timeline-card timeline-card-no-image">
-    <div class="timeline-content">
-      <span class="timeline-category">ENGINEERING LEADERSHIP</span>
-      <span class="timeline-year-text">2027</span>
-      <h2>Leading High-Performance Engineering Teams</h2>
-      <p>
-        Driving engineering excellence through technical leadership,
-        architecture decisions, mentoring and collaboration across
-        cross-functional teams.
-      </p>
-      <div class="timeline-tags">
-        <span>Leadership</span>
-        <span>Architecture</span>
-        <span>Agile</span>
+  <!-- Card without image -->
+  <li class="timeline-item">
+    <article class="timeline-card">
+      <div class="timeline-body">
+        <time datetime="2023-11">November 2023</time>
+        <h3>First customer</h3>
+        <p>We shipped an early version and signed our first paying customer.</p>
       </div>
-    </div>
-  </div>
-</article>
+    </article>
+  </li>
 
-
-<!-- Achievement 3 - With Image -->
-<article class="timeline-item left">
-  <div class="timeline-card">
-    <div class="timeline-image">
-      <img src="/assets/images/pexels-karola-g-6345367.jpg" alt="Cybersecurity and DevSecOps project">
-      <span class="timeline-year">2027</span>
-    </div>
-    <div class="timeline-content">
-      <span class="timeline-category">CLOUD SECURITY</span>
-      <h2>Integrating Security into Cloud Engineering</h2>
-      <p>
-        Implemented security-first engineering practices,
-        integrating automated vulnerability scanning,
-        secrets detection and security controls into CI/CD pipelines.
-      </p>
-      <div class="timeline-tags">
-        <span>DevSecOps</span>
-        <span>Cloudflare</span>
-        <span>Security</span>
+  <!-- Card without image -->
+  <li class="timeline-item">
+    <article class="timeline-card">
+      <div class="timeline-body">
+        <time datetime="2024-06">June 2024</time>
+        <h3>Team grows to ten</h3>
+        <p>New people joined across design, engineering and support.</p>
       </div>
-    </div>
-  </div>
-</article>
+    </article>
+  </li>
+
+  <!-- Card with image -->
+  <li class="timeline-item">
+    <article class="timeline-card">
+      <img src="/assets/images/pexels-karola-g-6345367.jpg" alt="Illustration of rolling waves">
+      <div class="timeline-body">
+        <time datetime="2025-02">February 2025</time>
+        <h3>New office opens</h3>
+        <p>We moved into a space with room for workshops and visitors.</p>
+      </div>
+    </article>
+  </li>
+</ol>

@@ -12,7 +12,7 @@ extra_css:
   <!-- Card with image -->
   <li class="timeline-item">
     <article class="timeline-card">
-      <img src="/assets/images/ms-dos-ibm-pc.jpg" alt="">
+      <!-- <img src="/assets/images/ms-dos-ibm-pc.jpg" alt=""> -->
       <div class="timeline-body">
         <time datetime="1997-04">April 1997</time>
         <h3>Introduction to a Computer</h3>

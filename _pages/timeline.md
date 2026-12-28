@@ -46,7 +46,7 @@ extra_css:
       <div class="timeline-body">
         <time datetime="2000-10">October 2000</time>
         <h3>C Programing Language</h3>
-        <p>Learned "C" as my first language, using Kernighan & Ritchie's "The C Programming Language".</p>
+        <p>Learned "C" as my first language, using Kernighan & Ritchie's The C Programming Language book.</p>
       </div>
     </article>
   </li>

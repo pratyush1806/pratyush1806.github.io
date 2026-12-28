@@ -80,7 +80,7 @@ extra_css:
       <div class="timeline-body">
         <time datetime="2002-10">October 2002</time>
         <h3>Computer Networking II</h3>
-        <p>Learned to crimp RJ45 connectors and set up my first Cat5 Hub network using Star Topology for a Cyber Cafe.</p>
+        <p>Learned to crimp RJ45 connectors and set up my first Cat5 "Hub" based network using Star Topology for a Cyber Cafe.</p>
       </div>
     </article>
   </li>

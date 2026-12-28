@@ -12,7 +12,7 @@ extra_css:
 <article class="timeline-item left">
   <div class="timeline-card">
     <div class="timeline-image">
-      <img src="/assets/images/pexels-karola-g-6345367" alt="Cloud architecture project">
+      <img src="/assets/images/pexels-karola-g-6345367.jpg" alt="Cloud architecture project">
       <span class="timeline-year">2027</span>
     </div>
     <div class="timeline-content">
@@ -59,7 +59,7 @@ extra_css:
 <article class="timeline-item left">
   <div class="timeline-card">
     <div class="timeline-image">
-      <img src="/assets/images/pexels-karola-g-6345367" alt="Cybersecurity and DevSecOps project">
+      <img src="/assets/images/pexels-karola-g-6345367.jpg" alt="Cybersecurity and DevSecOps project">
       <span class="timeline-year">2027</span>
     </div>
     <div class="timeline-content">

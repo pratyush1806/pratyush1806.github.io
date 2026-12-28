@@ -336,3 +336,25 @@
         transform: none;
     }
 }
+
+/* Timeline card without an image */
+
+.timeline-page .timeline-card-no-image {
+    min-height: 250px;
+    display: flex;
+    align-items: center;
+    background: linear-gradient(135deg, #ffffff, #f5f7ff);
+}
+
+.timeline-page .timeline-card-no-image .timeline-content {
+    width: 100%;
+}
+
+.timeline-page .timeline-year-text {
+    display: inline-block;
+    margin: 12px 0 0;
+    color: #94a3b8;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}

@@ -36,7 +36,7 @@ extra_css:
     <article class="timeline-card">
       <div class="timeline-body">
         <time datetime="2000-07">July 2000</time>
-        <h3>First ever Email Account</h3>
+        <h3>My first ever Email Account</h3>
         <p>Created my first Email account with @usa.net</p>
       </div>
     </article>
@@ -47,7 +47,7 @@ extra_css:
       <div class="timeline-body">
         <time datetime="2000-10">October 2000</time>
         <h3>C Programing Language</h3>
-        <p>Learned my first ever programming language C, using "The C Programming Language" by Dennis Ritchie</p>
+        <p>Learned my first ever programming language C, using "The C Programming Language" by Dennis Ritchie.</p>
       </div>
     </article>
   </li>
@@ -57,8 +57,8 @@ extra_css:
       <!-- <img src="/assets/images/assemble.jpeg" alt=""> -->
       <div class="timeline-body">
         <time datetime="2001-11">November 2001</time>
-        <h3>Assemble a PC</h3>
-        <p>Assembled my first ever PC, with Windows 98 as the Operating System</p>
+        <h3>Assembled a desktop PC</h3>
+        <p>Assembled my first ever PC, with Windows 98 as the Operating System.</p>
       </div>
     </article>
   </li>
@@ -68,8 +68,8 @@ extra_css:
       <!-- <img src="/assets/images/coaxial-cable.jpg" alt=""> -->
       <div class="timeline-body">
         <time datetime="2002-08">August 2002</time>
-        <h3>Computer Networking I</h3>
-        <p>Build my first ever Computer network using Ring Topology with coaxial cables and 3 Desktops at home</p>
+        <h3>Computer Networking I</h3>        
+        <p>Built my first home network with three desktops connected using Ring Topology over coaxial cables.</p>
       </div>
     </article>
   </li>
@@ -80,18 +80,17 @@ extra_css:
       <div class="timeline-body">
         <time datetime="2002-10">October 2002</time>
         <h3>Computer Networking II</h3>
-        <p>Learned to crimp RJ45 connectors and set up my first Cat5 hub network using Star Topology for a Cyber Cafe</p>
+        <p>Learned to crimp RJ45 connectors and set up my first Cat5 Hub network using Star Topology for a Cyber Cafe.</p>
       </div>
     </article>
-  </li>  
+  </li>
 
   <li class="timeline-item">
     <article class="timeline-card">
-    <!-- <img src="/assets/images/hub.jpg" alt=""> -->
       <div class="timeline-body">
-        <time datetime="2002-10">October 2002</time>
-        <h3>Computer Networking II</h3>
-        <p>Learned to crimp RJ45 connectors and set up my first Cat5 hub network using Star Topology for a Cyber Cafe</p>
+        <time datetime="2003-01">January 2003</time>
+        <h3>My first ever Web Page</h3>
+        <p>Got my first public webpage live using Yahoo Geocities</p>
       </div>
     </article>
   </li>
@@ -101,7 +100,17 @@ extra_css:
       <div class="timeline-body">
         <time datetime="2005-01">January 2005</time>
         <h3>Gmail Account</h3>
-        <p>Created my first Gmail account, which was available via invitation only</p>
+        <p>Created my first Gmail account, which was at that time available via invitations only.</p>
+      </div>
+    </article>
+  </li>
+
+  <li class="timeline-item">
+    <article class="timeline-card">
+      <div class="timeline-body">
+        <time datetime="2010-03">March 2010</time>
+        <h3>First AWS Cloud</h3>
+        <p>Deployed my first EC2 instance on AWS Cloud</p>
       </div>
     </article>
   </li>

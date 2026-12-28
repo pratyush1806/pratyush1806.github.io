@@ -1,8 +1,11 @@
 ---
 layout: page
-#title: Pratyush Majumdar
+title: About
 permalink: /about
+#body_class: timeline-page
 comments: false
+extra_css:
+  - /assets/css/about.css
 ---
 
 <div class="about-portfolio">

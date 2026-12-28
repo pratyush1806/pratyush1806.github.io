@@ -1,0 +1,16 @@
+.timeline-page .timeline {
+    position: relative;
+    padding-left: 40px;
+    border-left: 3px solid #007bff;
+}
+
+.timeline-page .timeline-item {
+    margin-bottom: 40px;
+    position: relative;
+}
+
+.timeline-page .timeline-content {
+    padding: 20px;
+    background: #f4f6f9;
+    border-radius: 10px;
+}

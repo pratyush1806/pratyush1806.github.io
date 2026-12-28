@@ -119,7 +119,7 @@ extra_css:
       <div class="timeline-body">
         <time datetime="2008-05">May 2008</time>
         <h3>LinkedIn Account</h3>
-        <p>Joined LinkedIn</p>
+        <p>Joined LinkedIn professional network.</p>
       </div>
     </article>
   </li>
@@ -128,7 +128,7 @@ extra_css:
     <article class="timeline-card">
       <div class="timeline-body">
         <time datetime="2010-03">March 2010</time>
-        <h3>First AWS Cloud</h3>
+        <h3>AWS Cloud Account</h3>
         <p>Deployed my first EC2 instance on AWS Cloud.</p>
       </div>
     </article>

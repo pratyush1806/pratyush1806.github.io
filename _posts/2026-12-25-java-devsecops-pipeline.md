@@ -51,6 +51,17 @@ Before implementing the pipeline, ensure that the following components are avail
 ### 2. Jenkins Server
 
 ### 3. SonarQube Server
+Deploy a SonarQube instance and configure it to accept analysis.
+1. Create a Project
+    1. Go to Projects -> Add Projects (Manually)
+    2. Follow the process and aquire the project key (to be used in Jenkins).
+2. Create a User
+    1. Go to Administration -> User -> Create User and create a user `jenkins`. 
+    2. Select the user and generate a Token (to be used in Jenkins).
+    3. Give the `jenkins` user all access (Browse, See Source Code, Administer Issues, Administer Security Hotspots,  Administer, Execute Analysis) to the project created above.
+3. Create a Webhook (Go to `Project Settings > Webhooks > Create`) for Quality Gates using the Jenkins Public URL. `https://<jenkins-public-url>/sonarqube-webhook/`.
+
+![Sonar Login](/assets/images/sonar-login.png)
 
 ### 4. Docker Hub
 Create a Docker Hub repository to store the application images.
@@ -88,27 +99,38 @@ Template for Fixed Emails. [Template](/assets/html/templates/fixed.html)
 12. Stage 12: Email Pipeline Status
 
 **1. Stage 1: Gitleaks Secrets Scan**\
+Gitleaks CLI inspects the source code and **Git commit history** for hardcoded credentials (such as API keys, passwords, private keys, and cloud tokens). It generates an output report `gitleaks-report.html`.
 
 **2. Stage 2: Build & Unit Tests**\
+The project uses the JUnit and Mockito to execute automated tests. The coverage-enabled test execution helps assess how much of the application code is exercised by the tests. The Stage uses the `mvn clean verify` command.
 
 **3. Stage 3: SAST Sonar Scan**\
+Static Application Security Testing (SAST) analyses source code without executing the application. The Jenkins pipeline sends the analysis to SonarQube using the configured server connection.
 
 **4. Stage 4: Quality Gates**\
+This stage checks the result of the SonarQube analysis. The pipeline waits for the SonarQube Quality Gate result, with a five-minute timeout. If the Quality Gate fails, Jenkins aborts the pipeline. In this stage Sonar hits the **configured Jenkins Webhook** to post the Quality Gate results as per pre configured rules.
 
 **5. Stage 5: Trivy Files Scan**\
+Trivy is an open-source security scanner that can identify vulnerabilities, exposed secrets and misconfigurations. In this stage, Trivy scans the application filesystem before Docker image creation. It generates an output report `trivy-fs-report.html`.
 
 **6. Stage 6: Snyk Dependency Scan**\
 
 **7. Stage 7: Docker Build**\
+Once the application passes the Quality Gate, Jenkins builds the Docker image. The `Dockerfile` defines how the Node.js application is packaged into a container.
 
 **8. Stage 8: Trivy Docker Image Scan**\
+Trivy therefore performs a second security assessment against the built Docker image. The scan identifies known vulnerabilities in the container image, including vulnerable operating system packages and application dependencies. It generates an output report `trivy-image-report.html`.
 
 **9. Stage 9: Docker Push to Docker Hub**\
+After the Docker image has been built and scanned, Jenkins pushes it to Docker Hub. The pipeline authenticates using credentials stored in Jenkins rather than embedding credentials in the Jenkinsfile.
 
 **10. Stage 10: Trigger Argo CD GitOps**\
+This stage integrates the CI pipeline with GitOps-based continuous deployment. Instead of directly deploying the application from Jenkins, the pipeline updates the Kubernetes deployment manifest using `yq` command in a separate GitOps repository.
 
 **11. Stage 11: DAST – OWASP ZAP Scan**\
+After triggering the GitOps update, the pipeline executes a Dynamic Application Security Testing (DAST) scan using OWASP ZAP. Unlike SAST, which analyses source code, DAST tests the running application from an external perspective. In this implementation, ZAP uses the application's OpenAPI specification to understand the available API endpoints and perform API security testing. It generates an output report `zap-report.html`.
 
 **12. Stage 12: Email Pipeline Status**
+The final stage provides visibility into the pipeline execution result. Jenkins can send notifications to the relevant stakeholders when the pipeline succeeds or fails.
 
 This blog demonstrates how to implement a practical DevSecOps CI/CD pipeline for a Java application using Jenkins and a collection of open-source security tools. DevSecOps is not about adding more security tools to a pipeline. It is about making security an automated, measurable and continuous part of software engineering.

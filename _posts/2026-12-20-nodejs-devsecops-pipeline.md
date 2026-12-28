@@ -169,7 +169,7 @@ Gitleaks CLI inspects the source code and **Git commit history** for hardcoded c
 Node.js applications frequently depend on third-party npm packages. A vulnerable dependency can introduce security risks even when the application code itself is secure. `npm audit` checks the dependency tree against known security advisories.
 
 **3. Stage 3: Quality Gates**\
-This stage checks the result of the SonarQube analysis. The pipeline waits for the SonarQube Quality Gate result, with a five-minute timeout. If the Quality Gate fails, Jenkins aborts the pipeline. In this stage Sonar hits the configured Jenkins Webhook to post the Quality Gate results as per pre configured rules.
+This stage checks the result of the SonarQube analysis. The pipeline waits for the SonarQube Quality Gate result, with a five-minute timeout. If the Quality Gate fails, Jenkins aborts the pipeline. In this stage Sonar hits the **configured Jenkins Webhook** to post the Quality Gate results as per pre configured rules.
 
 **4. Stage 4: Docker Build**\
 Once the application passes the Quality Gate, Jenkins builds the Docker image. The `Dockerfile` defines how the Node.js application is packaged into a container.

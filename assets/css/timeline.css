@@ -271,9 +271,13 @@
 
     .timeline-page .timeline-item.left::after,
     .timeline-page .timeline-item.right::after {
-        top: 30px;
+        /* top: 30px;
         right: auto;
-        left: -34px;
+        left: -34px; */
+        top: 30px;
+        left: -35px;
+        right: auto;
+        z-index: 5;
     }
 
     .timeline-page .timeline-image {

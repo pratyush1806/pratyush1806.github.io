@@ -9,7 +9,6 @@ extra_css:
 ---
 
 <ol class="timeline">
-  <!-- Card with image -->
   <li class="timeline-item">
     <article class="timeline-card">
       <!-- <img src="/assets/images/ms-dos-ibm-pc.jpg" alt=""> -->
@@ -90,7 +89,17 @@ extra_css:
       <div class="timeline-body">
         <time datetime="2003-01">January 2003</time>
         <h3>My first ever Web Page</h3>
-        <p>Got my first public webpage live using Yahoo Geocities</p>
+        <p>Got my first public webpage live using Yahoo Geocities.</p>
+      </div>
+    </article>
+  </li>
+
+  <li class="timeline-item">
+    <article class="timeline-card">
+      <div class="timeline-body">
+        <time datetime="2003-07">July 2003</time>
+        <h3>Engineering in Computer Science</h3>
+        <p>Started my Computer Science Engineering journey.</p>
       </div>
     </article>
   </li>
@@ -108,9 +117,19 @@ extra_css:
   <li class="timeline-item">
     <article class="timeline-card">
       <div class="timeline-body">
+        <time datetime="2008-05">May 2008</time>
+        <h3>LinkedIn Account</h3>
+        <p>Joined LinkedIn</p>
+      </div>
+    </article>
+  </li>
+
+  <li class="timeline-item">
+    <article class="timeline-card">
+      <div class="timeline-body">
         <time datetime="2010-03">March 2010</time>
         <h3>First AWS Cloud</h3>
-        <p>Deployed my first EC2 instance on AWS Cloud</p>
+        <p>Deployed my first EC2 instance on AWS Cloud.</p>
       </div>
     </article>
   </li>

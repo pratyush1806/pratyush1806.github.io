@@ -23,7 +23,7 @@ extra_css:
 
   <li class="timeline-item">
     <article class="timeline-card">
-      <img src="/assets/images/windows-31.jpeg" alt="">
+      <!-- <img src="/assets/images/windows-31.jpeg" alt=""> -->
       <div class="timeline-body">
         <time datetime="1999-07">July 1999</time>
         <h3>Windows 3.1</h3>
@@ -35,27 +35,37 @@ extra_css:
   <li class="timeline-item">
     <article class="timeline-card">
       <div class="timeline-body">
-        <time datetime="2000-10">October 2000</time>
-        <h3>C Programing Language</h3>
-        <p>Learned my first ever programming language C, using The C Programming Language by Dennis Ritchie</p>
+        <time datetime="2000-07">July 2000</time>
+        <h3>First ever Email Account</h3>
+        <p>Created my first Email account with @usa.net</p>
       </div>
     </article>
   </li>
 
   <li class="timeline-item">
     <article class="timeline-card">
-      <img src="/assets/images/assemble.jpeg" alt="">
+      <div class="timeline-body">
+        <time datetime="2000-10">October 2000</time>
+        <h3>C Programing Language</h3>
+        <p>Learned my first ever programming language C, using "The C Programming Language" by Dennis Ritchie</p>
+      </div>
+    </article>
+  </li>
+
+  <li class="timeline-item">
+    <article class="timeline-card">
+      <!-- <img src="/assets/images/assemble.jpeg" alt=""> -->
       <div class="timeline-body">
         <time datetime="2001-11">November 2001</time>
         <h3>Assemble a PC</h3>
-        <p>Assembled my first ever PC, with Windows 98 as the OS</p>
+        <p>Assembled my first ever PC, with Windows 98 as the Operating System</p>
       </div>
     </article>
   </li>
 
   <li class="timeline-item">
     <article class="timeline-card">
-      <img src="/assets/images/coaxial-cable.jpg" alt="">
+      <!-- <img src="/assets/images/coaxial-cable.jpg" alt=""> -->
       <div class="timeline-body">
         <time datetime="2002-08">August 2002</time>
         <h3>Computer Networking I</h3>
@@ -66,11 +76,32 @@ extra_css:
 
   <li class="timeline-item">
     <article class="timeline-card">
-    <img src="/assets/images/hub.jpg" alt="">
+    <!-- <img src="/assets/images/hub.jpg" alt=""> -->
       <div class="timeline-body">
         <time datetime="2002-10">October 2002</time>
         <h3>Computer Networking II</h3>
-        <p>Learned to crimp RJ45 connectors and set up my first Cat5 hub network using Star Topology</p>
+        <p>Learned to crimp RJ45 connectors and set up my first Cat5 hub network using Star Topology for a Cyber Cafe</p>
+      </div>
+    </article>
+  </li>  
+
+  <li class="timeline-item">
+    <article class="timeline-card">
+    <!-- <img src="/assets/images/hub.jpg" alt=""> -->
+      <div class="timeline-body">
+        <time datetime="2002-10">October 2002</time>
+        <h3>Computer Networking II</h3>
+        <p>Learned to crimp RJ45 connectors and set up my first Cat5 hub network using Star Topology for a Cyber Cafe</p>
+      </div>
+    </article>
+  </li>
+
+  <li class="timeline-item">
+    <article class="timeline-card">
+      <div class="timeline-body">
+        <time datetime="2005-01">January 2005</time>
+        <h3>Gmail Account</h3>
+        <p>Created my first Gmail account, which was available via invitation only</p>
       </div>
     </article>
   </li>

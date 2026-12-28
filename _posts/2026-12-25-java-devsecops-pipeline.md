@@ -114,6 +114,7 @@ This stage checks the result of the SonarQube analysis. The pipeline waits for t
 Trivy is an open-source security scanner that can identify vulnerabilities, exposed secrets and misconfigurations. In this stage, Trivy scans the application filesystem before Docker image creation. It generates an output report `trivy-fs-report.html`.
 
 **6. Stage 6: Snyk Dependency Scan**\
+Snyk is a developer-focused security platform that identifies vulnerabilities in open-source dependencies and application libraries. In this stage, Snyk scans the application source code and its dependencies to identify known security vulnerabilities before the application is packaged into a Docker image. It generates an output report `snyk-report.html`.
 
 **7. Stage 7: Docker Build**\
 Once the application passes the Quality Gate, Jenkins builds the Docker image. The `Dockerfile` defines how the Node.js application is packaged into a container.

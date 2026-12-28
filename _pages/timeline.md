@@ -15,7 +15,7 @@ extra_css:
       <div class="timeline-body">
         <time datetime="1997-04">April 1997</time>
         <h3>Introduction to a Computer</h3>
-        <p>Enrolled to a course to learn MS DOS and Wordstar 4. Used 1.44 MB floppies to boot the OS.</p>
+        <p>Enrolled to a course to learn MS-DOS and Wordstar 4. Used 1.44 MB floppy disks to boot the OS.</p>
       </div>
     </article>
   </li>
@@ -26,7 +26,7 @@ extra_css:
       <div class="timeline-body">
         <time datetime="1999-07">July 1999</time>
         <h3>Windows 3.1</h3>
-        <p>Used Windows 3.1 GUI with a coloured monitor.</p>
+        <p>My first GUI experience on Windows 3.1 with a coloured monitor and a mouse.</p>
       </div>
     </article>
   </li>
@@ -46,7 +46,7 @@ extra_css:
       <div class="timeline-body">
         <time datetime="2000-10">October 2000</time>
         <h3>C Programing Language</h3>
-        <p>Learned my first ever programming language C, using "The C Programming Language" by Dennis Ritchie.</p>
+        <p>Learned "C" as my first language, using Kernighan & Ritchie's "The C Programming Language".</p>
       </div>
     </article>
   </li>

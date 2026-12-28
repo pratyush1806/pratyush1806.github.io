@@ -9,49 +9,68 @@ extra_css:
 ---
 
 <ol class="timeline">
-
   <!-- Card with image -->
   <li class="timeline-item">
     <article class="timeline-card">
-      <img src="/assets/images/pexels-karola-g-6345367.jpg" alt="Illustration of mountains">
+      <img src="/assets/images/ms-dos-ibm-pc.jpg" alt="">
       <div class="timeline-body">
-        <time datetime="2023-03">March 2023</time>
-        <h3>Company founded</h3>
-        <p>Three of us started work from a shared studio with one idea and a borrowed desk.</p>
+        <time datetime="1997-04">April 1997</time>
+        <h3>Introduction to a Computer</h3>
+        <p>Enrolled to a course to learn MS DOS and Wordstar 4. Used 1.44 MB floppies to boot the OS.</p>
       </div>
     </article>
   </li>
 
-  <!-- Card without image -->
   <li class="timeline-item">
     <article class="timeline-card">
+      <img src="/assets/images/windows-31.jpeg" alt="">
       <div class="timeline-body">
-        <time datetime="2023-11">November 2023</time>
-        <h3>First customer</h3>
-        <p>We shipped an early version and signed our first paying customer.</p>
+        <time datetime="1999-07">July 1999</time>
+        <h3>Windows 3.1</h3>
+        <p>Used Windows 3.1 GUI with a coloured monitor.</p>
       </div>
     </article>
   </li>
 
-  <!-- Card without image -->
   <li class="timeline-item">
     <article class="timeline-card">
       <div class="timeline-body">
-        <time datetime="2024-06">June 2024</time>
-        <h3>Team grows to ten</h3>
-        <p>New people joined across design, engineering and support.</p>
+        <time datetime="2000-10">October 2000</time>
+        <h3>C Programing Language</h3>
+        <p>Learned my first ever programming language C, using The C Programming Language by Dennis Ritchie</p>
       </div>
     </article>
   </li>
 
-  <!-- Card with image -->
   <li class="timeline-item">
     <article class="timeline-card">
-      <img src="/assets/images/pexels-karola-g-6345367.jpg" alt="Illustration of rolling waves">
+      <img src="/assets/images/assemble.jpeg" alt="">
       <div class="timeline-body">
-        <time datetime="2025-02">February 2025</time>
-        <h3>New office opens</h3>
-        <p>We moved into a space with room for workshops and visitors.</p>
+        <time datetime="2001-11">November 2001</time>
+        <h3>Assemble a PC</h3>
+        <p>Assembled my first ever PC, with Windows 98 as the OS</p>
+      </div>
+    </article>
+  </li>
+
+  <li class="timeline-item">
+    <article class="timeline-card">
+      <img src="/assets/images/coaxial-cable.jpg" alt="">
+      <div class="timeline-body">
+        <time datetime="2002-08">August 2002</time>
+        <h3>Computer Networking I</h3>
+        <p>Build my first ever Computer network using Ring Topology with coaxial cables and 3 Desktops at home</p>
+      </div>
+    </article>
+  </li>
+
+  <li class="timeline-item">
+    <article class="timeline-card">
+    <img src="/assets/images/hub.jpg" alt="">
+      <div class="timeline-body">
+        <time datetime="2002-10">October 2002</time>
+        <h3>Computer Networking II</h3>
+        <p>Learned to crimp RJ45 connectors and set up my first Cat5 hub network using Star Topology</p>
       </div>
     </article>
   </li>

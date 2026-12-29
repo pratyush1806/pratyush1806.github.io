@@ -64,6 +64,17 @@ extra_css:
 
   <li class="timeline-item">
     <article class="timeline-card">
+      <!-- <img src="/assets/images/assemble.jpeg" alt=""> -->
+      <div class="timeline-body">
+        <time datetime="2002-07">July 2002</time>
+        <h3>Sold my first Software</h3>
+        <p>Built a Patient Management System using Visual Basic 6 and Microsoft Access for medical practices, and sold multiple licensed copies to doctors.</p>
+      </div>
+    </article>
+  </li>
+
+  <li class="timeline-item">
+    <article class="timeline-card">
       <!-- <img src="/assets/images/coaxial-cable.jpg" alt=""> -->
       <div class="timeline-body">
         <time datetime="2002-08">August 2002</time>
@@ -99,7 +110,7 @@ extra_css:
       <div class="timeline-body">
         <time datetime="2003-07">July 2003</time>
         <h3>Engineering in Computer Science</h3>
-        <p>Started my Computer Science Engineering journey.</p>
+        <p>Started my 4 years Bachelors in Computer Science & Engineering.</p>
       </div>
     </article>
   </li>
@@ -110,6 +121,16 @@ extra_css:
         <time datetime="2005-01">January 2005</time>
         <h3>Gmail Account</h3>
         <p>Created my first Gmail account, which was at that time available via invitations only.</p>
+      </div>
+    </article>
+  </li>
+
+  <li class="timeline-item">
+    <article class="timeline-card">
+      <div class="timeline-body">
+        <time datetime="2007-06">June 2007</time>
+        <h3>First Job</h3>
+        <p>Started my career at Compare Infobase on my Birthday.</p>
       </div>
     </article>
   </li>

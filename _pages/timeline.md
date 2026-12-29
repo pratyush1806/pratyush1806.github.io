@@ -129,7 +129,7 @@ extra_css:
     <article class="timeline-card">
       <div class="timeline-body">
         <time datetime="2007-06">June 2007</time>
-        <h3>First Job</h3>
+        <h3>My first job</h3>
         <p>Started my career at Compare Infobase on my Birthday.</p>
       </div>
     </article>

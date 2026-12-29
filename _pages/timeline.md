@@ -149,7 +149,7 @@ extra_css:
     <article class="timeline-card">
       <div class="timeline-body">
         <time datetime="2010-03">March 2010</time>
-        <h3>AWS Cloud Account</h3>
+        <h3>Introduction to Cloud</h3>
         <p>Deployed my first EC2 instance on AWS Cloud.</p>
       </div>
     </article>

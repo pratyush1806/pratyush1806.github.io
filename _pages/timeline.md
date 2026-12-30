@@ -129,7 +129,7 @@ extra_css:
     <article class="timeline-card">
       <div class="timeline-body">
         <time datetime="2004-09">September 2004</time>
-        <h3>Robotic Arm</h3>
+        <h3>Robotic Arm (College Project)</h3>
         <p>Build a Robotic Arm having 3 degrees of motion using stepper motors and scrap metals interfacing with the PC's parallel port using a code written in "C" language.</p>
       </div>
     </article>

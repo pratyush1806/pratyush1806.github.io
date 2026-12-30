@@ -67,7 +67,7 @@ extra_css:
       <div class="timeline-body">
         <time datetime="2001-12">December 2001</time>
         <h3>Redhat Linux</h3>
-        <p>My first hands-on experience with Red Hat Linux 6.0 ("Hedwig") using CLI only</p>
+        <p>My first hands-on experience with Red Hat Linux 6.0 (Hedwig) using CLI only interface.</p>
       </div>
     </article>
   </li>

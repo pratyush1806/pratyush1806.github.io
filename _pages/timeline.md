@@ -128,6 +128,16 @@ extra_css:
   <li class="timeline-item">
     <article class="timeline-card">
       <div class="timeline-body">
+        <time datetime="2004-09">September 2004</time>
+        <h3>Robotic Arm</h3>
+        <p>Build a Robotic Arm having 3 degrees of motion using stepper motors and scrap metals interfacing with the PC's parallel port using a code written in "C" language.</p>
+      </div>
+    </article>
+  </li>
+
+  <li class="timeline-item">
+    <article class="timeline-card">
+      <div class="timeline-body">
         <time datetime="2005-01">January 2005</time>
         <h3>Gmail Account</h3>
         <p>Created my first Gmail account, which was at that time available via invitations only.</p>

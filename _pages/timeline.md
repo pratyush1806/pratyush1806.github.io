@@ -64,6 +64,16 @@ extra_css:
 
   <li class="timeline-item">
     <article class="timeline-card">
+      <div class="timeline-body">
+        <time datetime="2001-12">December 2001</time>
+        <h3>Redhat Linux</h3>
+        <p>My first hands-on experience with Red Hat Linux 6.0 ("Hedwig") using CLI only</p>
+      </div>
+    </article>
+  </li>
+
+  <li class="timeline-item">
+    <article class="timeline-card">
       <!-- <img src="/assets/images/assemble.jpeg" alt=""> -->
       <div class="timeline-body">
         <time datetime="2002-07">July 2002</time>

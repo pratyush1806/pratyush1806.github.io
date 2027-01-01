@@ -65,6 +65,7 @@ extra_css:
 
   <li class="timeline-item">
     <article class="timeline-card">
+      <img src="/assets/images/redhat6.jpg" alt="">
       <div class="timeline-body">
         <time datetime="2001-12">December 2001</time>
         <h3>Redhat Linux</h3>
@@ -75,7 +76,7 @@ extra_css:
 
   <li class="timeline-item">
     <article class="timeline-card">
-      <!-- <img src="/assets/images/assemble.jpeg" alt=""> -->
+      <img src="/assets/images/vb-6.jpg" alt="">
       <div class="timeline-body">
         <time datetime="2002-07">July 2002</time>
         <h3>Sold my first Software</h3>
@@ -86,7 +87,7 @@ extra_css:
 
   <li class="timeline-item">
     <article class="timeline-card">
-      <!-- <img src="/assets/images/coaxial-cable.jpg" alt=""> -->
+      <img src="/assets/images/coaxial-nic.jpg" alt="">
       <div class="timeline-body">
         <time datetime="2002-08">August 2002</time>
         <h3>Computer Networking I</h3>        
@@ -108,6 +109,7 @@ extra_css:
 
   <li class="timeline-item">
     <article class="timeline-card">
+    <img src="/assets/images/yahoo.jpg" alt="">
       <div class="timeline-body">
         <time datetime="2003-01">January 2003</time>
         <h3>My first ever Web Page</h3>
@@ -138,6 +140,7 @@ extra_css:
 
   <li class="timeline-item">
     <article class="timeline-card">
+      <img src="/assets/images/gmail.jpg" alt="">
       <div class="timeline-body">
         <time datetime="2005-01">January 2005</time>
         <h3>Gmail Account</h3>
@@ -158,6 +161,7 @@ extra_css:
 
   <li class="timeline-item">
     <article class="timeline-card">
+      <img src="/assets/images/linkedin.jpg" alt="">
       <div class="timeline-body">
         <time datetime="2008-05">May 2008</time>
         <h3>LinkedIn Account</h3>
@@ -168,6 +172,7 @@ extra_css:
 
   <li class="timeline-item">
     <article class="timeline-card">
+      <img src="/assets/images/aws-cloud.jpg" alt="">
       <div class="timeline-body">
         <time datetime="2010-03">March 2010</time>
         <h3>Introduction to Cloud</h3>

@@ -127,11 +127,11 @@ Template for Fixed Emails. [Template](/assets/html/templates/fixed.html)
 3. Stage 3: Quality Gates
 4. Stage 4: Docker Build
 5. Stage 5: Trivy Image Scan
-6. Stage 5: Trivy Generate SBOM
-7. Stage 6: Docker Push to Docker Hub
-8. Stage 7: Trigger Argo CD GitOps
-9. Stage 8: DAST – OWASP ZAP Scan
-10. Stage 9: Email Pipeline Status
+6. Stage 6: Trivy Generate SBOM
+7. Stage 7: Docker Push to Docker Hub
+8. Stage 8: Trigger Argo CD GitOps
+9. Stage 9: DAST – OWASP ZAP Scan
+10. Stage 10: Email Pipeline Status
 
 A [Jenkinsfile](/assets/html/templates/Jenkinsfile) is a plain text file that defines an entire CI/CD (Continuous Integration / Continuous Delivery) pipeline as code for Jenkins.
 

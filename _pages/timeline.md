@@ -98,7 +98,7 @@ extra_css:
 
   <li class="timeline-item">
     <article class="timeline-card">
-    <!-- <img src="/assets/images/hub.jpg" alt=""> -->
+    <img src="/assets/images/cat5-network.jpg" alt="">
       <div class="timeline-body">
         <time datetime="2002-10">October 2002</time>
         <h3>Computer Networking II</h3>

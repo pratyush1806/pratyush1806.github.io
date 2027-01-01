@@ -133,7 +133,7 @@ Template for Fixed Emails. [Template](/assets/html/templates/fixed.html)
 9. Stage 9: DAST – OWASP ZAP Scan
 10. Stage 10: Email Pipeline Status
 
-A [Jenkinsfile](/assets/html/templates/Jenkinsfile) is a plain text file that defines an entire CI/CD (Continuous Integration / Continuous Delivery) pipeline as code for Jenkins.
+A [Jenkinsfile](/assets/html/templates/node/Jenkinsfile) is a plain text file that defines an entire CI/CD (Continuous Integration / Continuous Delivery) pipeline as code for Jenkins.
 
 ![Jenkins Stage](/assets/images/jenkins-stage.png)
 

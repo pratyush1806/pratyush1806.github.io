@@ -3,7 +3,7 @@ layout: post
 title: "Demystifying Kubernetes"
 author: pratyush
 categories: [ Tutorial ]
-image: assets/images/kubernetes.webp
+image: assets/images/kubernetes.jpg
 description: "Demystifying Kubernetes: A Comprehensive Guide"
 featured: true
 hidden: true

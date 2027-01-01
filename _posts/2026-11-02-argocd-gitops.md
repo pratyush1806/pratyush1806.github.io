@@ -5,7 +5,8 @@ author: pratyush
 categories: [ Tutorial ]
 image: assets/images/argocd.webp
 description: "Simplifying Kubernetes Deployments with Argo CD using GitOps and Continuous Delivery"
-comments: true
+featured: true
+hidden: true
 ---
 
 Argo CD is an open-source, declarative Continuous Delivery (CD) tool built specifically for Kubernetes. It follows the GitOps methodology, using Git repositories as the single source of truth for application configurations and deployment definitions.

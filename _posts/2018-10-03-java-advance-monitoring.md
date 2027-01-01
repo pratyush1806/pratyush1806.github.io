@@ -5,8 +5,7 @@ author: pratyush
 categories: [ Tuning, Tutorial ]
 image: assets/images/java-advance-monitoring.webp
 description: "Monitoring and performance tuning in Java"
-featured: true
-hidden: true
+comments: true
 ---
 
 Java advance monitoring and performance tuning settings to be applied in Java Application Server startup files. Works for both Tomcat and Wildfly.

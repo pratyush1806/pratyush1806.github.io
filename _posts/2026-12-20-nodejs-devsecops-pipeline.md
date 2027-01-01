@@ -126,11 +126,12 @@ Template for Fixed Emails. [Template](/assets/html/templates/fixed.html)
     6. npm Audit – Dependency Security
 3. Stage 3: Quality Gates
 4. Stage 4: Docker Build
-5. Stage 5: Trivy Docker Image Scan
-6. Stage 6: Docker Push to Docker Hub
-7. Stage 7: Trigger Argo CD GitOps
-8. Stage 8: DAST – OWASP ZAP Scan
-9. Stage 9: Email Pipeline Status
+5. Stage 5: Trivy Image Scan
+6. Stage 5: Trivy Generate SBOM
+7. Stage 6: Docker Push to Docker Hub
+8. Stage 7: Trigger Argo CD GitOps
+9. Stage 8: DAST – OWASP ZAP Scan
+10. Stage 9: Email Pipeline Status
 
 A [Jenkinsfile](/assets/html/templates/Jenkinsfile) is a plain text file that defines an entire CI/CD (Continuous Integration / Continuous Delivery) pipeline as code for Jenkins.
 
@@ -174,15 +175,18 @@ This stage checks the result of the SonarQube analysis. The pipeline waits for t
 **4. Stage 4: Docker Build**\
 Once the application passes the Quality Gate, Jenkins builds the Docker image. The `Dockerfile` defines how the Node.js application is packaged into a container.
 
-**5. Stage 5: Trivy Docker Image Scan**\
+**5. Stage 5: Trivy Image Scan**\
 Trivy therefore performs a second security assessment against the built Docker image. The scan identifies known vulnerabilities in the container image, including vulnerable operating system packages and application dependencies. It generates an output report `trivy-image-report.html`.
 
 ![Trivy Image Report](/assets/images/trivy-image-report.png)
 
-**6. Stage 6: Docker Push to Docker Hub**\
+**6. Stage 6: Trivy Generate SBOM**\
+Trivy generates a Software Bill of Materials (SBOM) for the built Docker image in `CycloneDX`format. It inventories the image's application dependencies and packages, providing a structured record of its software components. The generated SBOM is saved as `sbom.cdx.json` and can be used for software supply chain security, vulnerability tracking, and compliance assessments using [https://cyclonedx.github.io/Sunshine/](https://cyclonedx.github.io/Sunshine/).
+
+**7. Stage 7: Docker Push to Docker Hub**\
 After the Docker image has been built and scanned, Jenkins pushes it to Docker Hub. The pipeline authenticates using credentials stored in Jenkins rather than embedding credentials in the Jenkinsfile.
 
-**7. Stage 7: Trigger Argo CD GitOps**\
+**8. Stage 8: Trigger Argo CD GitOps**\
 This stage integrates the CI pipeline with GitOps-based continuous deployment. Instead of directly deploying the application from Jenkins, the pipeline updates the Kubernetes deployment manifest using `yq` command in a separate GitOps repository.
 
 The process works as follows:
@@ -192,12 +196,12 @@ The process works as follows:
 4. Argo CD detects the repository change.
 5. Argo CD synchronizes the Kubernetes cluster with the desired state defined in Git.
 
-**8. Stage 8: DAST – OWASP ZAP Scan**\
+**9. Stage 9: DAST – OWASP ZAP Scan**\
 After triggering the GitOps update, the pipeline executes a Dynamic Application Security Testing (DAST) scan using OWASP ZAP. Unlike SAST, which analyses source code, DAST tests the running application from an external perspective. In this implementation, ZAP uses the application's OpenAPI specification to understand the available API endpoints and perform API security testing. It generates an output report `zap-report.html`.
 
 ![ZAP Report](/assets/images/zap-report.png)
 
-**9. Stage 9: Email Pipeline Status**\
+**10. Stage 10: Email Pipeline Status**\
 The final stage provides visibility into the pipeline execution result. Jenkins can send notifications to the relevant stakeholders when the pipeline succeeds or fails.
 
 This blog demonstrates how to implement a practical DevSecOps CI/CD pipeline for a Node.js application using Jenkins and a collection of open-source security tools. DevSecOps is not about adding more security tools to a pipeline. It is about making security an automated, measurable and continuous part of software engineering.

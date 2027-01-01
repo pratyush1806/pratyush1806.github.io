@@ -11,7 +11,7 @@ extra_css:
 <ol class="timeline">
   <li class="timeline-item">
     <article class="timeline-card">
-      <img src="/assets/images/ms-dos-ibm-pc.jpg" alt="">
+      <img src="/assets/images/timeline/ms-dos-ibm-pc.jpg" alt="">
       <div class="timeline-body">
         <time datetime="1997-04">April 1997</time>
         <h3>Introduction to a Computer</h3>
@@ -22,7 +22,7 @@ extra_css:
 
   <li class="timeline-item">
     <article class="timeline-card">
-      <img src="/assets/images/windows-31.jpg" alt="">
+      <img src="/assets/images/timeline/windows-31.jpg" alt="">
       <div class="timeline-body">
         <time datetime="1999-07">July 1999</time>
         <h3>Windows 3.1</h3>
@@ -43,7 +43,7 @@ extra_css:
 
   <li class="timeline-item">
     <article class="timeline-card">
-      <img src="/assets/images/c-programming.jpg" alt="">
+      <img src="/assets/images/timeline/c-programming.jpg" alt="">
       <div class="timeline-body">
         <time datetime="2000-10">October 2000</time>
         <h3>C Programing Language</h3>
@@ -54,7 +54,7 @@ extra_css:
 
   <li class="timeline-item">
     <article class="timeline-card">
-      <img src="/assets/images/assemble.jpg" alt="">
+      <img src="/assets/images/timeline/assemble.jpg" alt="">
       <div class="timeline-body">
         <time datetime="2001-11">November 2001</time>
         <h3>Assembled a desktop PC</h3>
@@ -65,7 +65,7 @@ extra_css:
 
   <li class="timeline-item">
     <article class="timeline-card">
-      <img src="/assets/images/redhat6.jpg" alt="">
+      <img src="/assets/images/timeline/redhat6.jpg" alt="">
       <div class="timeline-body">
         <time datetime="2001-12">December 2001</time>
         <h3>Redhat Linux</h3>
@@ -76,7 +76,7 @@ extra_css:
 
   <li class="timeline-item">
     <article class="timeline-card">
-      <img src="/assets/images/vb-6.jpg" alt="">
+      <img src="/assets/images/timeline/vb-6.jpg" alt="">
       <div class="timeline-body">
         <time datetime="2002-07">July 2002</time>
         <h3>Sold my first Software</h3>
@@ -87,7 +87,7 @@ extra_css:
 
   <li class="timeline-item">
     <article class="timeline-card">
-      <img src="/assets/images/coaxial-nic.jpg" alt="">
+      <img src="/assets/images/timeline/coaxial-nic.jpg" alt="">
       <div class="timeline-body">
         <time datetime="2002-08">August 2002</time>
         <h3>Computer Networking I</h3>        
@@ -98,7 +98,7 @@ extra_css:
 
   <li class="timeline-item">
     <article class="timeline-card">
-    <img src="/assets/images/cat5-network.jpg" alt="">
+    <img src="/assets/images/timeline/cat5-network.jpg" alt="">
       <div class="timeline-body">
         <time datetime="2002-10">October 2002</time>
         <h3>Computer Networking II</h3>
@@ -109,7 +109,7 @@ extra_css:
 
   <li class="timeline-item">
     <article class="timeline-card">
-    <img src="/assets/images/yahoo.jpg" alt="">
+    <img src="/assets/images/timeline/yahoo.jpg" alt="">
       <div class="timeline-body">
         <time datetime="2003-01">January 2003</time>
         <h3>My first ever Web Page</h3>
@@ -140,7 +140,7 @@ extra_css:
 
   <li class="timeline-item">
     <article class="timeline-card">
-      <img src="/assets/images/gmail.jpg" alt="">
+      <img src="/assets/images/timeline/gmail.jpg" alt="">
       <div class="timeline-body">
         <time datetime="2005-01">January 2005</time>
         <h3>Gmail Account</h3>
@@ -161,7 +161,7 @@ extra_css:
 
   <li class="timeline-item">
     <article class="timeline-card">
-      <img src="/assets/images/linkedin.jpg" alt="">
+      <img src="/assets/images/timeline/linkedin.jpg" alt="">
       <div class="timeline-body">
         <time datetime="2008-05">May 2008</time>
         <h3>LinkedIn Account</h3>
@@ -172,7 +172,7 @@ extra_css:
 
   <li class="timeline-item">
     <article class="timeline-card">
-      <img src="/assets/images/aws-cloud.jpg" alt="">
+      <img src="/assets/images/timeline/aws-cloud.jpg" alt="">
       <div class="timeline-body">
         <time datetime="2010-03">March 2010</time>
         <h3>Introduction to Cloud</h3>

@@ -128,14 +128,14 @@ Template for Fixed Emails. [Template](/assets/html/templates/fixed.html)
 4. Stage 4: Docker Build
 5. Stage 5: Trivy Image Scan
 6. Stage 6: Trivy Generate SBOM
-7. Stage 7: Docker Push to Docker Hub
+7. Stage 7: Docker Push
 8. Stage 8: Trigger Argo CD GitOps
-9. Stage 9: DAST – OWASP ZAP Scan
-10. Stage 10: Email Pipeline Status
+9. Stage 9: DAST OWASP ZAP Scan
+10. Email Pipeline Status
 
 A [Jenkinsfile](/assets/html/templates/node/Jenkinsfile) is a plain text file that defines an entire CI/CD (Continuous Integration / Continuous Delivery) pipeline as code for Jenkins.
 
-![Jenkins Stage](/assets/images/jenkins-stage.png)
+![Jenkins Stage](/assets/images/nodejs/jenkins-stage.png)
 
 **1. Stage 1: NPM Install**\
 Jenkins initializes the required environment, reads the application version from package.json, identifies the Git commit and installs the Node.js dependencies.
@@ -143,7 +143,7 @@ Jenkins initializes the required environment, reads the application version from
 **2. Stage 2: Tests and Security Audits**\
 Instead of executing every test and security scan sequentially, **Jenkins runs five independent activities in parallel**. This reduces the overall pipeline execution time while providing multiple layers of security and quality validation.
 
-![Parallel Stages](/assets/images/parallel-stages.png)
+![Parallel Stages](/assets/images/nodejs/parallel-stages.png)
 
 **2.1. ESLint - Code Quality**\
 ESLint performs static code analysis to identify coding errors, problematic patterns and inconsistencies.
@@ -154,17 +154,17 @@ The project uses the native Node.js test runner to execute automated tests. The 
 **2.3. SonarQube – SAST**\
 Static Application Security Testing (SAST) analyses source code without executing the application. The Jenkins pipeline sends the analysis to SonarQube using the configured server connection.
 
-![Sonarqube](/assets/images/sonarqube.png)
+![Sonarqube](/assets/images/nodejs/sonarqube.png)
 
-**2.4. Trivy – Filesystem Scan**\
+**2.4. Trivy – Files Scan**\
 Trivy is an open-source security scanner that can identify vulnerabilities, exposed secrets and misconfigurations. In this stage, Trivy scans the application filesystem before Docker image creation. It generates an output report `trivy-fs-report.html`.
 
-![Trivy FS Report](/assets/images/trivy-fs-report.png)
+![Trivy FS Report](/assets/images/nodejs/trivy-fs-report.png)
 
 **2.5. Gitleaks Secrets Scan**\
 Gitleaks CLI inspects the source code and **Git commit history** for hardcoded credentials (such as API keys, passwords, private keys, and cloud tokens). It generates an output report `gitleaks-report.html`.
 
-![Gitleaks](/assets/images/gitleaks-report.png)
+![Gitleaks](/assets/images/nodejs/gitleaks-report.png)
 
 **2.6. npm Audit – Dependency Security**\
 Node.js applications frequently depend on third-party npm packages. A vulnerable dependency can introduce security risks even when the application code itself is secure. `npm audit` checks the dependency tree against known security advisories.
@@ -178,12 +178,12 @@ Once the application passes the Quality Gate, Jenkins builds the Docker image. T
 **5. Stage 5: Trivy Image Scan**\
 Trivy therefore performs a second security assessment against the built Docker image. The scan identifies known vulnerabilities in the container image, including vulnerable operating system packages and application dependencies. It generates an output report `trivy-image-report.html`.
 
-![Trivy Image Report](/assets/images/trivy-image-report.png)
+![Trivy Image Report](/assets/images/nodejs/trivy-image-report.png)
 
 **6. Stage 6: Trivy Generate SBOM**\
 Trivy generates a Software Bill of Materials (SBOM) for the built Docker image in `CycloneDX`format. It inventories the image's application dependencies and packages, providing a structured record of its software components. The generated SBOM is saved as `sbom.cdx.json` and can be used for software supply chain security, vulnerability tracking, and compliance assessments using [https://cyclonedx.github.io/Sunshine/](https://cyclonedx.github.io/Sunshine/).
 
-**7. Stage 7: Docker Push to Docker Hub**\
+**7. Stage 7: Docker Push**\
 After the Docker image has been built and scanned, Jenkins pushes it to Docker Hub. The pipeline authenticates using credentials stored in Jenkins rather than embedding credentials in the Jenkinsfile.
 
 **8. Stage 8: Trigger Argo CD GitOps**\
@@ -196,12 +196,12 @@ The process works as follows:
 4. Argo CD detects the repository change.
 5. Argo CD synchronizes the Kubernetes cluster with the desired state defined in Git.
 
-**9. Stage 9: DAST – OWASP ZAP Scan**\
+**9. Stage 9: DAST OWASP ZAP Scan**\
 After triggering the GitOps update, the pipeline executes a Dynamic Application Security Testing (DAST) scan using OWASP ZAP. Unlike SAST, which analyses source code, DAST tests the running application from an external perspective. In this implementation, ZAP uses the application's OpenAPI specification to understand the available API endpoints and perform API security testing. It generates an output report `zap-report.html`.
 
-![ZAP Report](/assets/images/zap-report.png)
+![ZAP Report](/assets/images/nodejs/zap-report.png)
 
-**10. Stage 10: Email Pipeline Status**\
+**10. Email Pipeline Status**\
 The final stage provides visibility into the pipeline execution result. Jenkins can send notifications to the relevant stakeholders when the pipeline succeeds or fails.
 
 This blog demonstrates how to implement a practical DevSecOps CI/CD pipeline for a Node.js application using Jenkins and a collection of open-source security tools. DevSecOps is not about adding more security tools to a pipeline. It is about making security an automated, measurable and continuous part of software engineering.

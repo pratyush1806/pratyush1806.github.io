@@ -11,7 +11,7 @@ extra_css:
 <ol class="timeline">
   <li class="timeline-item">
     <article class="timeline-card">
-      <!-- <img src="/assets/images/ms-dos-ibm-pc.jpg" alt=""> -->
+      <img src="/assets/images/ms-dos-ibm-pc.jpg" alt="">
       <div class="timeline-body">
         <time datetime="1997-04">April 1997</time>
         <h3>Introduction to a Computer</h3>
@@ -22,7 +22,7 @@ extra_css:
 
   <li class="timeline-item">
     <article class="timeline-card">
-      <!-- <img src="/assets/images/windows-31.jpeg" alt=""> -->
+      <img src="/assets/images/windows-31.jpg" alt="">
       <div class="timeline-body">
         <time datetime="1999-07">July 1999</time>
         <h3>Windows 3.1</h3>
@@ -43,6 +43,7 @@ extra_css:
 
   <li class="timeline-item">
     <article class="timeline-card">
+      <img src="/assets/images/c-programming.jpg" alt="">
       <div class="timeline-body">
         <time datetime="2000-10">October 2000</time>
         <h3>C Programing Language</h3>
@@ -53,7 +54,7 @@ extra_css:
 
   <li class="timeline-item">
     <article class="timeline-card">
-      <!-- <img src="/assets/images/assemble.jpeg" alt=""> -->
+      <img src="/assets/images/assemble.jpg" alt="">
       <div class="timeline-body">
         <time datetime="2001-11">November 2001</time>
         <h3>Assembled a desktop PC</h3>
